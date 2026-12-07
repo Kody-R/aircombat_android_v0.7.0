@@ -1,0 +1,62 @@
+[
+  {
+    "name": "AS1 Watchtower",
+    "effect": "scan"
+  },
+  {
+    "name": "AS3 Veil",
+    "effect": "guard"
+  },
+  {
+    "name": "KC-135",
+    "effect": "fuel"
+  },
+  {
+    "name": "ES1 Overseer",
+    "effect": "scan"
+  },
+  {
+    "name": "ES3 Blackout",
+    "effect": "guard"
+  },
+  {
+    "name": "KC-46",
+    "effect": "fuel"
+  },
+  {
+    "name": "E-3 Sentry",
+    "effect": "scan"
+  },
+  {
+    "name": "EA-18G Growler",
+    "effect": "guard"
+  },
+  {
+    "name": "KC-10",
+    "effect": "fuel"
+  },
+  {
+    "name": "E-2D Hawkeye",
+    "effect": "scan"
+  },
+  {
+    "name": "EC-130",
+    "effect": "guard"
+  },
+  {
+    "name": "A330 MRTT",
+    "effect": "fuel"
+  },
+  {
+    "name": "SR-71X Recon",
+    "effect": "scan"
+  },
+  {
+    "name": "EF-111",
+    "effect": "guard"
+  },
+  {
+    "name": "Victor Tanker",
+    "effect": "fuel"
+  }
+]

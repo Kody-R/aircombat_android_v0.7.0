@@ -1,0 +1,4182 @@
+[
+  {
+    "id": 0,
+    "name": "F-5E",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 57,
+      "strike": 45,
+      "agility": 74,
+      "survivability": 59,
+      "speed": 59,
+      "payload": 45,
+      "avionics": 48,
+      "stealth": 29,
+      "endurance": 52,
+      "reliability": 70,
+      "support": 56,
+      "versatility": 53
+    }
+  },
+  {
+    "id": 1,
+    "name": "MiG-21bis",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 64,
+      "strike": 39,
+      "agility": 57,
+      "survivability": 60,
+      "speed": 72,
+      "payload": 49,
+      "avionics": 53,
+      "stealth": 27,
+      "endurance": 58,
+      "reliability": 67,
+      "support": 52,
+      "versatility": 46
+    }
+  },
+  {
+    "id": 2,
+    "name": "F-4E",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 58,
+      "strike": 64,
+      "agility": 46,
+      "survivability": 72,
+      "speed": 59,
+      "payload": 71,
+      "avionics": 56,
+      "stealth": 26,
+      "endurance": 73,
+      "reliability": 67,
+      "support": 60,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 3,
+    "name": "Mirage 2000",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 67,
+      "strike": 42,
+      "agility": 60,
+      "survivability": 63,
+      "speed": 75,
+      "payload": 52,
+      "avionics": 57,
+      "stealth": 30,
+      "endurance": 60,
+      "reliability": 68,
+      "support": 52,
+      "versatility": 49
+    }
+  },
+  {
+    "id": 4,
+    "name": "F-16C",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 78,
+      "survivability": 61,
+      "speed": 65,
+      "payload": 51,
+      "avionics": 56,
+      "stealth": 35,
+      "endurance": 56,
+      "reliability": 72,
+      "support": 58,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 5,
+    "name": "MiG-29",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 77,
+      "survivability": 62,
+      "speed": 65,
+      "payload": 51,
+      "avionics": 56,
+      "stealth": 35,
+      "endurance": 56,
+      "reliability": 72,
+      "support": 58,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 6,
+    "name": "A-10C",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 46,
+      "strike": 75,
+      "agility": 37,
+      "survivability": 91,
+      "speed": 48,
+      "payload": 76,
+      "avionics": 54,
+      "stealth": 27,
+      "endurance": 75,
+      "reliability": 75,
+      "support": 61,
+      "versatility": 52
+    }
+  },
+  {
+    "id": 7,
+    "name": "Su-25",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 43,
+      "strike": 72,
+      "agility": 38,
+      "survivability": 88,
+      "speed": 45,
+      "payload": 70,
+      "avionics": 50,
+      "stealth": 24,
+      "endurance": 72,
+      "reliability": 74,
+      "support": 59,
+      "versatility": 49
+    }
+  },
+  {
+    "id": 8,
+    "name": "F/A-18C",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 63,
+      "strike": 63,
+      "agility": 63,
+      "survivability": 68,
+      "speed": 62,
+      "payload": 63,
+      "avionics": 60,
+      "stealth": 35,
+      "endurance": 66,
+      "reliability": 72,
+      "support": 64,
+      "versatility": 72
+    }
+  },
+  {
+    "id": 9,
+    "name": "F-15C",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 61,
+      "survivability": 69,
+      "speed": 81,
+      "payload": 61,
+      "avionics": 65,
+      "stealth": 36,
+      "endurance": 66,
+      "reliability": 70,
+      "support": 56,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 10,
+    "name": "F-14D",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 57,
+      "survivability": 70,
+      "speed": 81,
+      "payload": 67,
+      "avionics": 65,
+      "stealth": 36,
+      "endurance": 69,
+      "reliability": 70,
+      "support": 56,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 11,
+    "name": "Su-27",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 64,
+      "strike": 70,
+      "agility": 52,
+      "survivability": 77,
+      "speed": 65,
+      "payload": 71,
+      "avionics": 64,
+      "stealth": 32,
+      "endurance": 73,
+      "reliability": 69,
+      "support": 62,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 12,
+    "name": "Rafale",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 66,
+      "strike": 66,
+      "agility": 67,
+      "survivability": 70,
+      "speed": 65,
+      "payload": 63,
+      "avionics": 64,
+      "stealth": 38,
+      "endurance": 66,
+      "reliability": 73,
+      "support": 66,
+      "versatility": 75
+    }
+  },
+  {
+    "id": 13,
+    "name": "F-22A",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 75,
+      "survivability": 70,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 77,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 67,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 14,
+    "name": "YF-23",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 77,
+      "survivability": 68,
+      "speed": 77,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 70,
+      "endurance": 62,
+      "reliability": 68,
+      "support": 59,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 15,
+    "name": "A2 Lancer",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 64,
+      "strike": 70,
+      "agility": 55,
+      "survivability": 77,
+      "speed": 65,
+      "payload": 71,
+      "avionics": 64,
+      "stealth": 32,
+      "endurance": 73,
+      "reliability": 69,
+      "support": 62,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 16,
+    "name": "E2 Wraith",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 75,
+      "survivability": 67,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 77,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 67,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 17,
+    "name": "E4 Talon",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 69,
+      "strike": 57,
+      "agility": 81,
+      "survivability": 62,
+      "speed": 71,
+      "payload": 51,
+      "avionics": 64,
+      "stealth": 41,
+      "endurance": 56,
+      "reliability": 74,
+      "support": 58,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 18,
+    "name": "F-86F",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 57,
+      "strike": 45,
+      "agility": 70,
+      "survivability": 58,
+      "speed": 59,
+      "payload": 45,
+      "avionics": 48,
+      "stealth": 29,
+      "endurance": 52,
+      "reliability": 70,
+      "support": 56,
+      "versatility": 53
+    }
+  },
+  {
+    "id": 19,
+    "name": "MiG-15bis",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 57,
+      "strike": 45,
+      "agility": 70,
+      "survivability": 58,
+      "speed": 59,
+      "payload": 45,
+      "avionics": 48,
+      "stealth": 29,
+      "endurance": 52,
+      "reliability": 70,
+      "support": 56,
+      "versatility": 53
+    }
+  },
+  {
+    "id": 20,
+    "name": "MiG-17",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 57,
+      "strike": 45,
+      "agility": 70,
+      "survivability": 58,
+      "speed": 59,
+      "payload": 45,
+      "avionics": 48,
+      "stealth": 29,
+      "endurance": 52,
+      "reliability": 70,
+      "support": 56,
+      "versatility": 53
+    }
+  },
+  {
+    "id": 21,
+    "name": "F-100D",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 57,
+      "strike": 57,
+      "agility": 59,
+      "survivability": 63,
+      "speed": 56,
+      "payload": 51,
+      "avionics": 52,
+      "stealth": 29,
+      "endurance": 58,
+      "reliability": 70,
+      "support": 62,
+      "versatility": 66
+    }
+  },
+  {
+    "id": 22,
+    "name": "F-104G",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 64,
+      "strike": 39,
+      "agility": 56,
+      "survivability": 61,
+      "speed": 72,
+      "payload": 49,
+      "avionics": 53,
+      "stealth": 27,
+      "endurance": 58,
+      "reliability": 67,
+      "support": 52,
+      "versatility": 46
+    }
+  },
+  {
+    "id": 23,
+    "name": "Mirage III",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 64,
+      "strike": 39,
+      "agility": 56,
+      "survivability": 61,
+      "speed": 72,
+      "payload": 49,
+      "avionics": 53,
+      "stealth": 27,
+      "endurance": 58,
+      "reliability": 67,
+      "support": 52,
+      "versatility": 46
+    }
+  },
+  {
+    "id": 24,
+    "name": "F-8E",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 64,
+      "strike": 39,
+      "agility": 56,
+      "survivability": 61,
+      "speed": 72,
+      "payload": 49,
+      "avionics": 53,
+      "stealth": 27,
+      "endurance": 58,
+      "reliability": 67,
+      "support": 52,
+      "versatility": 46
+    }
+  },
+  {
+    "id": 25,
+    "name": "A-4E",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 40,
+      "strike": 69,
+      "agility": 43,
+      "survivability": 77,
+      "speed": 42,
+      "payload": 58,
+      "avionics": 46,
+      "stealth": 21,
+      "endurance": 64,
+      "reliability": 73,
+      "support": 57,
+      "versatility": 46
+    }
+  },
+  {
+    "id": 26,
+    "name": "A-6E",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 43,
+      "strike": 72,
+      "agility": 44,
+      "survivability": 79,
+      "speed": 45,
+      "payload": 61,
+      "avionics": 50,
+      "stealth": 24,
+      "endurance": 66,
+      "reliability": 74,
+      "support": 57,
+      "versatility": 49
+    }
+  },
+  {
+    "id": 27,
+    "name": "F-111F",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 58,
+      "strike": 64,
+      "agility": 49,
+      "survivability": 69,
+      "speed": 59,
+      "payload": 62,
+      "avionics": 56,
+      "stealth": 26,
+      "endurance": 67,
+      "reliability": 67,
+      "support": 58,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 28,
+    "name": "Tornado IDS",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 60,
+      "strike": 60,
+      "agility": 60,
+      "survivability": 65,
+      "speed": 59,
+      "payload": 54,
+      "avionics": 56,
+      "stealth": 32,
+      "endurance": 60,
+      "reliability": 71,
+      "support": 62,
+      "versatility": 69
+    }
+  },
+  {
+    "id": 29,
+    "name": "AV-8B",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 43,
+      "strike": 72,
+      "agility": 44,
+      "survivability": 79,
+      "speed": 45,
+      "payload": 61,
+      "avionics": 50,
+      "stealth": 24,
+      "endurance": 66,
+      "reliability": 74,
+      "support": 57,
+      "versatility": 49
+    }
+  },
+  {
+    "id": 30,
+    "name": "F-14A",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 70,
+      "strike": 45,
+      "agility": 58,
+      "survivability": 64,
+      "speed": 78,
+      "payload": 55,
+      "avionics": 61,
+      "stealth": 33,
+      "endurance": 62,
+      "reliability": 69,
+      "support": 54,
+      "versatility": 52
+    }
+  },
+  {
+    "id": 31,
+    "name": "F-14B",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 70,
+      "strike": 45,
+      "agility": 58,
+      "survivability": 64,
+      "speed": 78,
+      "payload": 55,
+      "avionics": 61,
+      "stealth": 33,
+      "endurance": 62,
+      "reliability": 69,
+      "support": 54,
+      "versatility": 52
+    }
+  },
+  {
+    "id": 32,
+    "name": "F-15E",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 61,
+      "strike": 67,
+      "agility": 50,
+      "survivability": 70,
+      "speed": 62,
+      "payload": 65,
+      "avionics": 60,
+      "stealth": 29,
+      "endurance": 69,
+      "reliability": 68,
+      "support": 60,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 33,
+    "name": "F-16A",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 72,
+      "survivability": 61,
+      "speed": 65,
+      "payload": 51,
+      "avionics": 56,
+      "stealth": 35,
+      "endurance": 56,
+      "reliability": 72,
+      "support": 58,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 34,
+    "name": "F/A-18E",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 63,
+      "strike": 63,
+      "agility": 61,
+      "survivability": 66,
+      "speed": 62,
+      "payload": 57,
+      "avionics": 60,
+      "stealth": 35,
+      "endurance": 62,
+      "reliability": 72,
+      "support": 64,
+      "versatility": 72
+    }
+  },
+  {
+    "id": 35,
+    "name": "Gripen C",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 72,
+      "survivability": 61,
+      "speed": 65,
+      "payload": 51,
+      "avionics": 56,
+      "stealth": 35,
+      "endurance": 56,
+      "reliability": 72,
+      "support": 58,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 36,
+    "name": "Typhoon",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 63,
+      "strike": 63,
+      "agility": 61,
+      "survivability": 66,
+      "speed": 62,
+      "payload": 57,
+      "avionics": 60,
+      "stealth": 35,
+      "endurance": 62,
+      "reliability": 72,
+      "support": 64,
+      "versatility": 72
+    }
+  },
+  {
+    "id": 37,
+    "name": "Su-30",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 64,
+      "strike": 70,
+      "agility": 52,
+      "survivability": 72,
+      "speed": 65,
+      "payload": 68,
+      "avionics": 64,
+      "stealth": 32,
+      "endurance": 71,
+      "reliability": 69,
+      "support": 60,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 38,
+    "name": "Su-35",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 74,
+      "survivability": 63,
+      "speed": 68,
+      "payload": 54,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 58,
+      "reliability": 73,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 39,
+    "name": "MiG-31",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 60,
+      "survivability": 66,
+      "speed": 81,
+      "payload": 58,
+      "avionics": 65,
+      "stealth": 36,
+      "endurance": 64,
+      "reliability": 70,
+      "support": 54,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 40,
+    "name": "J-10",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 74,
+      "survivability": 63,
+      "speed": 68,
+      "payload": 54,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 58,
+      "reliability": 73,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 41,
+    "name": "J-20",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 68,
+      "survivability": 69,
+      "speed": 74,
+      "payload": 61,
+      "avionics": 77,
+      "stealth": 67,
+      "endurance": 66,
+      "reliability": 67,
+      "support": 61,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 42,
+    "name": "F-35A",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 68,
+      "survivability": 69,
+      "speed": 74,
+      "payload": 61,
+      "avionics": 77,
+      "stealth": 67,
+      "endurance": 66,
+      "reliability": 67,
+      "support": 61,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 43,
+    "name": "Su-57",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 68,
+      "survivability": 69,
+      "speed": 74,
+      "payload": 61,
+      "avionics": 77,
+      "stealth": 67,
+      "endurance": 66,
+      "reliability": 67,
+      "support": 61,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 44,
+    "name": "X-29",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 72,
+      "strike": 60,
+      "agility": 77,
+      "survivability": 67,
+      "speed": 74,
+      "payload": 60,
+      "avionics": 68,
+      "stealth": 44,
+      "endurance": 61,
+      "reliability": 74,
+      "support": 60,
+      "versatility": 68
+    }
+  },
+  {
+    "id": 45,
+    "name": "X-31",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 72,
+      "strike": 60,
+      "agility": 77,
+      "survivability": 67,
+      "speed": 74,
+      "payload": 60,
+      "avionics": 68,
+      "stealth": 44,
+      "endurance": 61,
+      "reliability": 74,
+      "support": 60,
+      "versatility": 68
+    }
+  },
+  {
+    "id": 46,
+    "name": "F-14X Sabercat",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 79,
+      "strike": 54,
+      "agility": 63,
+      "survivability": 70,
+      "speed": 87,
+      "payload": 64,
+      "avionics": 72,
+      "stealth": 42,
+      "endurance": 67,
+      "reliability": 72,
+      "support": 56,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 47,
+    "name": "A-10X Ironhog",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 55,
+      "strike": 84,
+      "agility": 50,
+      "survivability": 86,
+      "speed": 57,
+      "payload": 73,
+      "avionics": 66,
+      "stealth": 36,
+      "endurance": 73,
+      "reliability": 78,
+      "support": 61,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 48,
+    "name": "SR-71X Darkstar",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 70,
+      "survivability": 71,
+      "speed": 77,
+      "payload": 64,
+      "avionics": 80,
+      "stealth": 70,
+      "endurance": 67,
+      "reliability": 68,
+      "support": 61,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 49,
+    "name": "F-15X Imperial Eagle",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 70,
+      "strike": 76,
+      "agility": 55,
+      "survivability": 76,
+      "speed": 71,
+      "payload": 74,
+      "avionics": 72,
+      "stealth": 38,
+      "endurance": 74,
+      "reliability": 70,
+      "support": 62,
+      "versatility": 71
+    }
+  },
+  {
+    "id": 50,
+    "name": "AD1 Swift",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 84,
+      "survivability": 61,
+      "speed": 68,
+      "payload": 48,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 54,
+      "reliability": 73,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 51,
+    "name": "ED1 Stinger",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 69,
+      "strike": 57,
+      "agility": 84,
+      "survivability": 61,
+      "speed": 71,
+      "payload": 48,
+      "avionics": 64,
+      "stealth": 41,
+      "endurance": 54,
+      "reliability": 74,
+      "support": 58,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 52,
+    "name": "A7",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 72,
+      "strike": 72,
+      "agility": 66,
+      "survivability": 70,
+      "speed": 71,
+      "payload": 63,
+      "avionics": 72,
+      "stealth": 44,
+      "endurance": 66,
+      "reliability": 74,
+      "support": 66,
+      "versatility": 81
+    }
+  },
+  {
+    "id": 53,
+    "name": "A10",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 64,
+      "strike": 70,
+      "agility": 46,
+      "survivability": 78,
+      "speed": 65,
+      "payload": 80,
+      "avionics": 64,
+      "stealth": 32,
+      "endurance": 78,
+      "reliability": 69,
+      "support": 62,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 54,
+    "name": "A12",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 76,
+      "strike": 51,
+      "agility": 64,
+      "survivability": 68,
+      "speed": 84,
+      "payload": 61,
+      "avionics": 69,
+      "stealth": 39,
+      "endurance": 66,
+      "reliability": 71,
+      "support": 54,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 55,
+    "name": "AFB-1 Longbow",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 70,
+      "strike": 76,
+      "agility": 46,
+      "survivability": 78,
+      "speed": 71,
+      "payload": 80,
+      "avionics": 72,
+      "stealth": 38,
+      "endurance": 78,
+      "reliability": 70,
+      "support": 62,
+      "versatility": 71
+    }
+  },
+  {
+    "id": 56,
+    "name": "Anvil",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 49,
+      "strike": 78,
+      "agility": 37,
+      "survivability": 92,
+      "speed": 51,
+      "payload": 76,
+      "avionics": 58,
+      "stealth": 30,
+      "endurance": 75,
+      "reliability": 76,
+      "support": 61,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 57,
+    "name": "Barracuda",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 52,
+      "strike": 81,
+      "agility": 37,
+      "survivability": 92,
+      "speed": 54,
+      "payload": 76,
+      "avionics": 62,
+      "stealth": 33,
+      "endurance": 75,
+      "reliability": 77,
+      "support": 61,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 58,
+    "name": "X-02 Wyvern",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 64,
+      "survivability": 68,
+      "speed": 81,
+      "payload": 61,
+      "avionics": 65,
+      "stealth": 36,
+      "endurance": 66,
+      "reliability": 70,
+      "support": 54,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 59,
+    "name": "X-02S Strike Wyvern",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 69,
+      "strike": 69,
+      "agility": 66,
+      "survivability": 70,
+      "speed": 68,
+      "payload": 63,
+      "avionics": 68,
+      "stealth": 41,
+      "endurance": 66,
+      "reliability": 74,
+      "support": 66,
+      "versatility": 78
+    }
+  },
+  {
+    "id": 60,
+    "name": "ADF-01 FALKEN",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 81,
+      "survivability": 66,
+      "speed": 77,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 70,
+      "endurance": 62,
+      "reliability": 68,
+      "support": 59,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 61,
+    "name": "ADFX-01 Morgan",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 64,
+      "strike": 70,
+      "agility": 46,
+      "survivability": 78,
+      "speed": 65,
+      "payload": 80,
+      "avionics": 64,
+      "stealth": 32,
+      "endurance": 78,
+      "reliability": 69,
+      "support": 62,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 62,
+    "name": "ADF-11F Raven",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 81,
+      "survivability": 66,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 77,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 67,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 63,
+    "name": "CFA-44 Nosferatu",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 70,
+      "strike": 76,
+      "agility": 46,
+      "survivability": 78,
+      "speed": 71,
+      "payload": 80,
+      "avionics": 72,
+      "stealth": 38,
+      "endurance": 78,
+      "reliability": 70,
+      "support": 62,
+      "versatility": 71
+    }
+  },
+  {
+    "id": 64,
+    "name": "ASF-X Shinden II",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 84,
+      "survivability": 61,
+      "speed": 68,
+      "payload": 48,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 54,
+      "reliability": 73,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 65,
+    "name": "XFA-27",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 69,
+      "strike": 69,
+      "agility": 66,
+      "survivability": 70,
+      "speed": 68,
+      "payload": 63,
+      "avionics": 68,
+      "stealth": 41,
+      "endurance": 66,
+      "reliability": 74,
+      "support": 66,
+      "versatility": 78
+    }
+  },
+  {
+    "id": 66,
+    "name": "XFA-33 Fenrir",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 81,
+      "survivability": 66,
+      "speed": 77,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 70,
+      "endurance": 62,
+      "reliability": 68,
+      "support": 59,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 67,
+    "name": "XR-45 Cariburn",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 84,
+      "survivability": 61,
+      "speed": 68,
+      "payload": 48,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 54,
+      "reliability": 73,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 68,
+    "name": "YR-99 Forneus",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 69,
+      "strike": 57,
+      "agility": 84,
+      "survivability": 61,
+      "speed": 71,
+      "payload": 48,
+      "avionics": 64,
+      "stealth": 41,
+      "endurance": 54,
+      "reliability": 74,
+      "support": 58,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 69,
+    "name": "YR-302 Fregata",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 55,
+      "strike": 84,
+      "agility": 37,
+      "survivability": 92,
+      "speed": 57,
+      "payload": 76,
+      "avionics": 66,
+      "stealth": 36,
+      "endurance": 75,
+      "reliability": 78,
+      "support": 61,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 70,
+    "name": "GAF-1 Varcolac",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 64,
+      "strike": 70,
+      "agility": 46,
+      "survivability": 78,
+      "speed": 65,
+      "payload": 80,
+      "avionics": 64,
+      "stealth": 32,
+      "endurance": 78,
+      "reliability": 69,
+      "support": 62,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 71,
+    "name": "F-16X Stormhawk",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 84,
+      "survivability": 61,
+      "speed": 68,
+      "payload": 48,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 54,
+      "reliability": 73,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 72,
+    "name": "F-4X Wraithguard",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 67,
+      "strike": 73,
+      "agility": 46,
+      "survivability": 78,
+      "speed": 68,
+      "payload": 80,
+      "avionics": 68,
+      "stealth": 35,
+      "endurance": 78,
+      "reliability": 70,
+      "support": 62,
+      "versatility": 68
+    }
+  },
+  {
+    "id": 73,
+    "name": "F/A-18X Sea Fury",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 72,
+      "strike": 72,
+      "agility": 66,
+      "survivability": 70,
+      "speed": 71,
+      "payload": 63,
+      "avionics": 72,
+      "stealth": 44,
+      "endurance": 66,
+      "reliability": 74,
+      "support": 66,
+      "versatility": 81
+    }
+  },
+  {
+    "id": 74,
+    "name": "F-22X Obsidian",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 70,
+      "strike": 62,
+      "agility": 81,
+      "survivability": 66,
+      "speed": 71,
+      "payload": 55,
+      "avionics": 73,
+      "stealth": 64,
+      "endurance": 62,
+      "reliability": 66,
+      "support": 59,
+      "versatility": 64
+    }
+  },
+  {
+    "id": 75,
+    "name": "F-35X Fulminator",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 81,
+      "survivability": 66,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 77,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 67,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 76,
+    "name": "F-111X Bedrock",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 70,
+      "strike": 76,
+      "agility": 46,
+      "survivability": 78,
+      "speed": 71,
+      "payload": 80,
+      "avionics": 72,
+      "stealth": 38,
+      "endurance": 78,
+      "reliability": 70,
+      "support": 62,
+      "versatility": 71
+    }
+  },
+  {
+    "id": 77,
+    "name": "F-8X Templar",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 84,
+      "survivability": 61,
+      "speed": 68,
+      "payload": 48,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 54,
+      "reliability": 73,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 78,
+    "name": "F-104X Comet",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 76,
+      "strike": 51,
+      "agility": 64,
+      "survivability": 68,
+      "speed": 84,
+      "payload": 61,
+      "avionics": 69,
+      "stealth": 39,
+      "endurance": 66,
+      "reliability": 71,
+      "support": 54,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 79,
+    "name": "MiG-31X Winterhound",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 79,
+      "strike": 54,
+      "agility": 64,
+      "survivability": 68,
+      "speed": 87,
+      "payload": 61,
+      "avionics": 72,
+      "stealth": 42,
+      "endurance": 66,
+      "reliability": 72,
+      "support": 54,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 80,
+    "name": "Su-47X Black Swan",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 84,
+      "survivability": 61,
+      "speed": 68,
+      "payload": 48,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 54,
+      "reliability": 73,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 81,
+    "name": "YF-23X Nightweaver",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 81,
+      "survivability": 66,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 77,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 67,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 82,
+    "name": "AV-8X War Kite",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 55,
+      "strike": 84,
+      "agility": 37,
+      "survivability": 92,
+      "speed": 57,
+      "payload": 76,
+      "avionics": 66,
+      "stealth": 36,
+      "endurance": 75,
+      "reliability": 78,
+      "support": 61,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 83,
+    "name": "XF-101 Peregrine",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 84,
+      "survivability": 61,
+      "speed": 68,
+      "payload": 48,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 54,
+      "reliability": 73,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 84,
+    "name": "XF-102 Manticore",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 67,
+      "strike": 73,
+      "agility": 46,
+      "survivability": 78,
+      "speed": 68,
+      "payload": 80,
+      "avionics": 68,
+      "stealth": 35,
+      "endurance": 78,
+      "reliability": 70,
+      "support": 62,
+      "versatility": 68
+    }
+  },
+  {
+    "id": 85,
+    "name": "XF-103 Specter",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 81,
+      "survivability": 66,
+      "speed": 77,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 70,
+      "endurance": 62,
+      "reliability": 68,
+      "support": 59,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 86,
+    "name": "XF-104 Tempest",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 84,
+      "survivability": 61,
+      "speed": 68,
+      "payload": 48,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 54,
+      "reliability": 73,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 87,
+    "name": "XF-105 Leviathan",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 67,
+      "strike": 73,
+      "agility": 46,
+      "survivability": 78,
+      "speed": 68,
+      "payload": 80,
+      "avionics": 68,
+      "stealth": 35,
+      "endurance": 78,
+      "reliability": 70,
+      "support": 62,
+      "versatility": 68
+    }
+  },
+  {
+    "id": 88,
+    "name": "XF-106 Valkyrie",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 79,
+      "strike": 54,
+      "agility": 64,
+      "survivability": 68,
+      "speed": 87,
+      "payload": 61,
+      "avionics": 72,
+      "stealth": 42,
+      "endurance": 66,
+      "reliability": 72,
+      "support": 54,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 89,
+    "name": "XF-107 Chimera",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 66,
+      "strike": 66,
+      "agility": 66,
+      "survivability": 70,
+      "speed": 65,
+      "payload": 63,
+      "avionics": 64,
+      "stealth": 38,
+      "endurance": 66,
+      "reliability": 73,
+      "support": 66,
+      "versatility": 75
+    }
+  },
+  {
+    "id": 90,
+    "name": "XF-108 Eclipse",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 81,
+      "survivability": 66,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 77,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 67,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 91,
+    "name": "XF-109 Revenant",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 81,
+      "survivability": 66,
+      "speed": 77,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 70,
+      "endurance": 62,
+      "reliability": 68,
+      "support": 59,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 92,
+    "name": "XF-110 Sovereign",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 64,
+      "strike": 70,
+      "agility": 46,
+      "survivability": 78,
+      "speed": 65,
+      "payload": 80,
+      "avionics": 64,
+      "stealth": 32,
+      "endurance": 78,
+      "reliability": 69,
+      "support": 62,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 93,
+    "name": "F-20 Tigershark",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 74,
+      "survivability": 59,
+      "speed": 65,
+      "payload": 45,
+      "avionics": 56,
+      "stealth": 35,
+      "endurance": 52,
+      "reliability": 72,
+      "support": 56,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 94,
+    "name": "F-106 Delta Dart",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 60,
+      "survivability": 63,
+      "speed": 81,
+      "payload": 52,
+      "avionics": 65,
+      "stealth": 36,
+      "endurance": 60,
+      "reliability": 70,
+      "support": 52,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 95,
+    "name": "F-102 Delta Dagger",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 52,
+      "strike": 81,
+      "agility": 37,
+      "survivability": 91,
+      "speed": 54,
+      "payload": 76,
+      "avionics": 62,
+      "stealth": 33,
+      "endurance": 75,
+      "reliability": 77,
+      "support": 61,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 96,
+    "name": "F-105 Thunderchief",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 67,
+      "strike": 59,
+      "agility": 75,
+      "survivability": 70,
+      "speed": 68,
+      "payload": 55,
+      "avionics": 69,
+      "stealth": 61,
+      "endurance": 62,
+      "reliability": 65,
+      "support": 59,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 97,
+    "name": "F-117 Nighthawk",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 74,
+      "survivability": 59,
+      "speed": 68,
+      "payload": 45,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 52,
+      "reliability": 73,
+      "support": 56,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 98,
+    "name": "Su-47 Berkut",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 76,
+      "strike": 51,
+      "agility": 60,
+      "survivability": 63,
+      "speed": 84,
+      "payload": 52,
+      "avionics": 69,
+      "stealth": 39,
+      "endurance": 60,
+      "reliability": 71,
+      "support": 52,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 99,
+    "name": "MiG-25 Foxbat",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 46,
+      "strike": 75,
+      "agility": 37,
+      "survivability": 91,
+      "speed": 48,
+      "payload": 76,
+      "avionics": 54,
+      "stealth": 27,
+      "endurance": 75,
+      "reliability": 75,
+      "support": 61,
+      "versatility": 52
+    }
+  },
+  {
+    "id": 100,
+    "name": "MiG-35",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 70,
+      "strike": 62,
+      "agility": 75,
+      "survivability": 70,
+      "speed": 71,
+      "payload": 55,
+      "avionics": 73,
+      "stealth": 64,
+      "endurance": 62,
+      "reliability": 66,
+      "support": 59,
+      "versatility": 64
+    }
+  },
+  {
+    "id": 101,
+    "name": "J-16",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 69,
+      "strike": 57,
+      "agility": 74,
+      "survivability": 59,
+      "speed": 71,
+      "payload": 45,
+      "avionics": 64,
+      "stealth": 41,
+      "endurance": 52,
+      "reliability": 74,
+      "support": 56,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 102,
+    "name": "J-35",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 70,
+      "strike": 45,
+      "agility": 60,
+      "survivability": 63,
+      "speed": 78,
+      "payload": 52,
+      "avionics": 61,
+      "stealth": 33,
+      "endurance": 60,
+      "reliability": 69,
+      "support": 52,
+      "versatility": 52
+    }
+  },
+  {
+    "id": 103,
+    "name": "Tejas",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 49,
+      "strike": 78,
+      "agility": 37,
+      "survivability": 91,
+      "speed": 51,
+      "payload": 76,
+      "avionics": 58,
+      "stealth": 30,
+      "endurance": 75,
+      "reliability": 76,
+      "support": 61,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 104,
+    "name": "JF-17",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 75,
+      "survivability": 70,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 77,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 67,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 105,
+    "name": "Mirage F1",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 74,
+      "survivability": 59,
+      "speed": 65,
+      "payload": 45,
+      "avionics": 56,
+      "stealth": 35,
+      "endurance": 52,
+      "reliability": 72,
+      "support": 56,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 106,
+    "name": "Saab 35 Draken",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 60,
+      "survivability": 63,
+      "speed": 81,
+      "payload": 52,
+      "avionics": 65,
+      "stealth": 36,
+      "endurance": 60,
+      "reliability": 70,
+      "support": 52,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 107,
+    "name": "Saab 37 Viggen",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 52,
+      "strike": 81,
+      "agility": 37,
+      "survivability": 91,
+      "speed": 54,
+      "payload": 76,
+      "avionics": 62,
+      "stealth": 33,
+      "endurance": 75,
+      "reliability": 77,
+      "support": 61,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 108,
+    "name": "A-7 Corsair",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 67,
+      "strike": 59,
+      "agility": 75,
+      "survivability": 70,
+      "speed": 68,
+      "payload": 55,
+      "avionics": 69,
+      "stealth": 61,
+      "endurance": 62,
+      "reliability": 65,
+      "support": 59,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 109,
+    "name": "F-2 Viper Zero",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 74,
+      "survivability": 59,
+      "speed": 68,
+      "payload": 45,
+      "avionics": 60,
+      "stealth": 38,
+      "endurance": 52,
+      "reliability": 73,
+      "support": 56,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 110,
+    "name": "F-5E-R001 Bengal",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 57,
+      "strike": 45,
+      "agility": 78,
+      "survivability": 58,
+      "speed": 59,
+      "payload": 45,
+      "avionics": 51,
+      "stealth": 29,
+      "endurance": 61,
+      "reliability": 67,
+      "support": 56,
+      "versatility": 53
+    }
+  },
+  {
+    "id": 111,
+    "name": "MiG-21bis-R002 Needle",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 64,
+      "strike": 39,
+      "agility": 54,
+      "survivability": 58,
+      "speed": 72,
+      "payload": 58,
+      "avionics": 65,
+      "stealth": 27,
+      "endurance": 58,
+      "reliability": 64,
+      "support": 52,
+      "versatility": 46
+    }
+  },
+  {
+    "id": 112,
+    "name": "F-4E-R003 Poltergeist",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 58,
+      "strike": 64,
+      "agility": 43,
+      "survivability": 73,
+      "speed": 59,
+      "payload": 74,
+      "avionics": 59,
+      "stealth": 26,
+      "endurance": 73,
+      "reliability": 64,
+      "support": 69,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 113,
+    "name": "Mirage-R004 Mirage Nocturne",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 67,
+      "strike": 42,
+      "agility": 63,
+      "survivability": 62,
+      "speed": 75,
+      "payload": 52,
+      "avionics": 69,
+      "stealth": 30,
+      "endurance": 60,
+      "reliability": 65,
+      "support": 52,
+      "versatility": 49
+    }
+  },
+  {
+    "id": 114,
+    "name": "F-16C-R005 Gyrfalcon",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 97,
+      "survivability": 58,
+      "speed": 65,
+      "payload": 51,
+      "avionics": 59,
+      "stealth": 35,
+      "endurance": 56,
+      "reliability": 69,
+      "support": 58,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 115,
+    "name": "MiG-29-R006 Direwolf",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 78,
+      "survivability": 63,
+      "speed": 65,
+      "payload": 54,
+      "avionics": 59,
+      "stealth": 35,
+      "endurance": 65,
+      "reliability": 69,
+      "support": 58,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 116,
+    "name": "A-10C-R007 Iron Boar",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 46,
+      "strike": 75,
+      "agility": 34,
+      "survivability": 100,
+      "speed": 48,
+      "payload": 76,
+      "avionics": 57,
+      "stealth": 27,
+      "endurance": 75,
+      "reliability": 72,
+      "support": 61,
+      "versatility": 52
+    }
+  },
+  {
+    "id": 117,
+    "name": "Su-25-R008 Ironclad",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 52,
+      "strike": 72,
+      "agility": 37,
+      "survivability": 86,
+      "speed": 45,
+      "payload": 73,
+      "avionics": 53,
+      "stealth": 24,
+      "endurance": 72,
+      "reliability": 71,
+      "support": 59,
+      "versatility": 49
+    }
+  },
+  {
+    "id": 118,
+    "name": "F/A-18C-R009 Yellowjacket",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 63,
+      "strike": 63,
+      "agility": 64,
+      "survivability": 69,
+      "speed": 62,
+      "payload": 66,
+      "avionics": 63,
+      "stealth": 35,
+      "endurance": 75,
+      "reliability": 69,
+      "support": 64,
+      "versatility": 72
+    }
+  },
+  {
+    "id": 119,
+    "name": "F-15C-R010 Golden Eagle",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 64,
+      "survivability": 68,
+      "speed": 81,
+      "payload": 61,
+      "avionics": 77,
+      "stealth": 36,
+      "endurance": 66,
+      "reliability": 67,
+      "support": 56,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 120,
+    "name": "F-14D-R011 Sabertooth",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 54,
+      "survivability": 68,
+      "speed": 81,
+      "payload": 76,
+      "avionics": 77,
+      "stealth": 36,
+      "endurance": 69,
+      "reliability": 67,
+      "support": 56,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 121,
+    "name": "Su-27-R012 Snow Leopard",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 64,
+      "strike": 70,
+      "agility": 49,
+      "survivability": 78,
+      "speed": 65,
+      "payload": 74,
+      "avionics": 67,
+      "stealth": 32,
+      "endurance": 73,
+      "reliability": 66,
+      "support": 71,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 122,
+    "name": "Rafale-R013 Mistral",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 66,
+      "strike": 66,
+      "agility": 66,
+      "survivability": 69,
+      "speed": 65,
+      "payload": 69,
+      "avionics": 67,
+      "stealth": 38,
+      "endurance": 66,
+      "reliability": 70,
+      "support": 66,
+      "versatility": 84
+    }
+  },
+  {
+    "id": 123,
+    "name": "F-22A-R014 Nightclaw",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 81,
+      "survivability": 78,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 64,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 124,
+    "name": "YF-23-R015 Night Widow",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 96,
+      "survivability": 65,
+      "speed": 77,
+      "payload": 55,
+      "avionics": 83,
+      "stealth": 70,
+      "endurance": 62,
+      "reliability": 65,
+      "support": 59,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 125,
+    "name": "A2-R016 Paladin",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 64,
+      "strike": 70,
+      "agility": 52,
+      "survivability": 75,
+      "speed": 65,
+      "payload": 80,
+      "avionics": 76,
+      "stealth": 32,
+      "endurance": 73,
+      "reliability": 66,
+      "support": 62,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 126,
+    "name": "E2-R017 Gravewind",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 81,
+      "survivability": 75,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 64,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 127,
+    "name": "E4-R018 Razorclaw",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 69,
+      "strike": 57,
+      "agility": 82,
+      "survivability": 63,
+      "speed": 71,
+      "payload": 54,
+      "avionics": 67,
+      "stealth": 41,
+      "endurance": 65,
+      "reliability": 71,
+      "support": 58,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 128,
+    "name": "F-86F-R019 Silverblade",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 57,
+      "strike": 45,
+      "agility": 74,
+      "survivability": 57,
+      "speed": 59,
+      "payload": 45,
+      "avionics": 51,
+      "stealth": 29,
+      "endurance": 61,
+      "reliability": 67,
+      "support": 56,
+      "versatility": 53
+    }
+  },
+  {
+    "id": 129,
+    "name": "MiG-15bis-R020 Frostfang",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 57,
+      "strike": 45,
+      "agility": 89,
+      "survivability": 55,
+      "speed": 59,
+      "payload": 45,
+      "avionics": 51,
+      "stealth": 29,
+      "endurance": 52,
+      "reliability": 67,
+      "support": 56,
+      "versatility": 53
+    }
+  },
+  {
+    "id": 130,
+    "name": "MiG-17-R021 Icefang",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 57,
+      "strike": 45,
+      "agility": 71,
+      "survivability": 59,
+      "speed": 59,
+      "payload": 48,
+      "avionics": 51,
+      "stealth": 29,
+      "endurance": 61,
+      "reliability": 67,
+      "support": 56,
+      "versatility": 53
+    }
+  },
+  {
+    "id": 131,
+    "name": "F-100D-R022 Sunblade",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 57,
+      "strike": 57,
+      "agility": 58,
+      "survivability": 62,
+      "speed": 56,
+      "payload": 57,
+      "avionics": 55,
+      "stealth": 29,
+      "endurance": 58,
+      "reliability": 67,
+      "support": 62,
+      "versatility": 75
+    }
+  },
+  {
+    "id": 132,
+    "name": "F-104G-R023 Shooting Star",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 64,
+      "strike": 39,
+      "agility": 53,
+      "survivability": 59,
+      "speed": 72,
+      "payload": 58,
+      "avionics": 65,
+      "stealth": 27,
+      "endurance": 58,
+      "reliability": 64,
+      "support": 52,
+      "versatility": 46
+    }
+  },
+  {
+    "id": 133,
+    "name": "Mirage-R024 Glasswing",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 64,
+      "strike": 39,
+      "agility": 56,
+      "survivability": 59,
+      "speed": 72,
+      "payload": 52,
+      "avionics": 56,
+      "stealth": 27,
+      "endurance": 67,
+      "reliability": 64,
+      "support": 52,
+      "versatility": 46
+    }
+  },
+  {
+    "id": 134,
+    "name": "F-8E-R025 Sea Lance",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 64,
+      "strike": 39,
+      "agility": 59,
+      "survivability": 60,
+      "speed": 72,
+      "payload": 49,
+      "avionics": 65,
+      "stealth": 27,
+      "endurance": 58,
+      "reliability": 64,
+      "support": 52,
+      "versatility": 46
+    }
+  },
+  {
+    "id": 135,
+    "name": "A-4E-R026 Sea Raider",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 49,
+      "strike": 69,
+      "agility": 42,
+      "survivability": 75,
+      "speed": 42,
+      "payload": 61,
+      "avionics": 49,
+      "stealth": 21,
+      "endurance": 64,
+      "reliability": 70,
+      "support": 57,
+      "versatility": 46
+    }
+  },
+  {
+    "id": 136,
+    "name": "A-6E-R027 Deepstrike",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 43,
+      "strike": 72,
+      "agility": 44,
+      "survivability": 77,
+      "speed": 45,
+      "payload": 64,
+      "avionics": 53,
+      "stealth": 24,
+      "endurance": 75,
+      "reliability": 71,
+      "support": 57,
+      "versatility": 49
+    }
+  },
+  {
+    "id": 137,
+    "name": "F-111F-R028 Earthshaker",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 58,
+      "strike": 64,
+      "agility": 46,
+      "survivability": 67,
+      "speed": 59,
+      "payload": 71,
+      "avionics": 68,
+      "stealth": 26,
+      "endurance": 67,
+      "reliability": 64,
+      "support": 58,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 138,
+    "name": "Tornado-R029 Dust Devil",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 60,
+      "strike": 60,
+      "agility": 57,
+      "survivability": 66,
+      "speed": 59,
+      "payload": 57,
+      "avionics": 59,
+      "stealth": 32,
+      "endurance": 60,
+      "reliability": 68,
+      "support": 71,
+      "versatility": 69
+    }
+  },
+  {
+    "id": 139,
+    "name": "AV-8B-R030 Kestrel",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 43,
+      "strike": 72,
+      "agility": 44,
+      "survivability": 77,
+      "speed": 45,
+      "payload": 64,
+      "avionics": 53,
+      "stealth": 24,
+      "endurance": 75,
+      "reliability": 71,
+      "support": 57,
+      "versatility": 49
+    }
+  },
+  {
+    "id": 140,
+    "name": "F-14A-R031 Wildcat",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 70,
+      "strike": 45,
+      "agility": 61,
+      "survivability": 63,
+      "speed": 78,
+      "payload": 55,
+      "avionics": 73,
+      "stealth": 33,
+      "endurance": 62,
+      "reliability": 66,
+      "support": 54,
+      "versatility": 52
+    }
+  },
+  {
+    "id": 141,
+    "name": "F-14B-R032 Hellcat",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 70,
+      "strike": 45,
+      "agility": 55,
+      "survivability": 62,
+      "speed": 78,
+      "payload": 64,
+      "avionics": 73,
+      "stealth": 33,
+      "endurance": 62,
+      "reliability": 66,
+      "support": 54,
+      "versatility": 52
+    }
+  },
+  {
+    "id": 142,
+    "name": "F-15E-R033 War Eagle",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 61,
+      "strike": 67,
+      "agility": 47,
+      "survivability": 71,
+      "speed": 62,
+      "payload": 68,
+      "avionics": 63,
+      "stealth": 29,
+      "endurance": 69,
+      "reliability": 65,
+      "support": 69,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 143,
+    "name": "F-16A-R034 Merlin",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 76,
+      "survivability": 60,
+      "speed": 65,
+      "payload": 51,
+      "avionics": 59,
+      "stealth": 35,
+      "endurance": 65,
+      "reliability": 69,
+      "support": 58,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 144,
+    "name": "F/A-18E-R035 Murder Hornet",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 63,
+      "strike": 63,
+      "agility": 58,
+      "survivability": 67,
+      "speed": 62,
+      "payload": 60,
+      "avionics": 63,
+      "stealth": 35,
+      "endurance": 62,
+      "reliability": 69,
+      "support": 73,
+      "versatility": 72
+    }
+  },
+  {
+    "id": 145,
+    "name": "Gripen-R036 Gryphon",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 73,
+      "survivability": 62,
+      "speed": 65,
+      "payload": 54,
+      "avionics": 59,
+      "stealth": 35,
+      "endurance": 65,
+      "reliability": 69,
+      "support": 58,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 146,
+    "name": "Typhoon-R037 Maelstrom",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 63,
+      "strike": 63,
+      "agility": 60,
+      "survivability": 65,
+      "speed": 62,
+      "payload": 63,
+      "avionics": 63,
+      "stealth": 35,
+      "endurance": 62,
+      "reliability": 69,
+      "support": 64,
+      "versatility": 81
+    }
+  },
+  {
+    "id": 147,
+    "name": "Su-30-R038 Sable",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 73,
+      "strike": 70,
+      "agility": 51,
+      "survivability": 70,
+      "speed": 65,
+      "payload": 71,
+      "avionics": 67,
+      "stealth": 32,
+      "endurance": 71,
+      "reliability": 66,
+      "support": 60,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 148,
+    "name": "Su-35-R039 White Tiger",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 75,
+      "survivability": 64,
+      "speed": 68,
+      "payload": 57,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 67,
+      "reliability": 70,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 149,
+    "name": "MiG-31-R040 Wolfhound",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 63,
+      "survivability": 65,
+      "speed": 81,
+      "payload": 58,
+      "avionics": 77,
+      "stealth": 36,
+      "endurance": 64,
+      "reliability": 67,
+      "support": 54,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 150,
+    "name": "J-10-R041 Jade Falcon",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 93,
+      "survivability": 60,
+      "speed": 68,
+      "payload": 54,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 58,
+      "reliability": 70,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 151,
+    "name": "J-20-R042 Jade Shadow",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 87,
+      "survivability": 66,
+      "speed": 74,
+      "payload": 61,
+      "avionics": 80,
+      "stealth": 67,
+      "endurance": 66,
+      "reliability": 64,
+      "support": 61,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 152,
+    "name": "F-35A-R043 Thunderhead",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 84,
+      "survivability": 67,
+      "speed": 74,
+      "payload": 61,
+      "avionics": 80,
+      "stealth": 67,
+      "endurance": 66,
+      "reliability": 64,
+      "support": 61,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 153,
+    "name": "Su-57-R044 Borealis",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 74,
+      "survivability": 77,
+      "speed": 74,
+      "payload": 61,
+      "avionics": 80,
+      "stealth": 67,
+      "endurance": 66,
+      "reliability": 64,
+      "support": 61,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 154,
+    "name": "X-29-R045 Switchblade",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 72,
+      "strike": 60,
+      "agility": 78,
+      "survivability": 68,
+      "speed": 74,
+      "payload": 63,
+      "avionics": 71,
+      "stealth": 44,
+      "endurance": 70,
+      "reliability": 71,
+      "support": 60,
+      "versatility": 68
+    }
+  },
+  {
+    "id": 155,
+    "name": "X-31-R046 Pinwheel",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 72,
+      "strike": 60,
+      "agility": 81,
+      "survivability": 66,
+      "speed": 74,
+      "payload": 60,
+      "avionics": 71,
+      "stealth": 44,
+      "endurance": 70,
+      "reliability": 71,
+      "support": 60,
+      "versatility": 68
+    }
+  },
+  {
+    "id": 156,
+    "name": "F-14X-R047 Thunder Cat",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 79,
+      "strike": 54,
+      "agility": 60,
+      "survivability": 68,
+      "speed": 87,
+      "payload": 73,
+      "avionics": 84,
+      "stealth": 42,
+      "endurance": 67,
+      "reliability": 69,
+      "support": 56,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 157,
+    "name": "A-10X-R048 Steel Tusk",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 55,
+      "strike": 84,
+      "agility": 50,
+      "survivability": 84,
+      "speed": 57,
+      "payload": 76,
+      "avionics": 69,
+      "stealth": 36,
+      "endurance": 82,
+      "reliability": 75,
+      "support": 61,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 158,
+    "name": "SR-71X-R049 Midnight Arrow",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 86,
+      "survivability": 69,
+      "speed": 77,
+      "payload": 64,
+      "avionics": 83,
+      "stealth": 70,
+      "endurance": 67,
+      "reliability": 65,
+      "support": 61,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 159,
+    "name": "F-15X-R050 High King",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 79,
+      "strike": 76,
+      "agility": 54,
+      "survivability": 74,
+      "speed": 71,
+      "payload": 77,
+      "avionics": 75,
+      "stealth": 38,
+      "endurance": 74,
+      "reliability": 67,
+      "support": 62,
+      "versatility": 71
+    }
+  },
+  {
+    "id": 160,
+    "name": "AD1-R051 Swiftblade",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 85,
+      "survivability": 62,
+      "speed": 68,
+      "payload": 51,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 63,
+      "reliability": 70,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 161,
+    "name": "ED1-R052 Venom",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 69,
+      "strike": 57,
+      "agility": 88,
+      "survivability": 60,
+      "speed": 71,
+      "payload": 48,
+      "avionics": 67,
+      "stealth": 41,
+      "endurance": 63,
+      "reliability": 71,
+      "support": 58,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 162,
+    "name": "A7-R053 Sunfire",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 72,
+      "strike": 72,
+      "agility": 63,
+      "survivability": 71,
+      "speed": 71,
+      "payload": 66,
+      "avionics": 75,
+      "stealth": 44,
+      "endurance": 66,
+      "reliability": 71,
+      "support": 75,
+      "versatility": 81
+    }
+  },
+  {
+    "id": 163,
+    "name": "A10-R054 Bastion",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 64,
+      "strike": 70,
+      "agility": 43,
+      "survivability": 79,
+      "speed": 65,
+      "payload": 83,
+      "avionics": 67,
+      "stealth": 32,
+      "endurance": 78,
+      "reliability": 66,
+      "support": 71,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 164,
+    "name": "A12-R055 Skywarden",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 76,
+      "strike": 51,
+      "agility": 67,
+      "survivability": 67,
+      "speed": 84,
+      "payload": 61,
+      "avionics": 81,
+      "stealth": 39,
+      "endurance": 66,
+      "reliability": 68,
+      "support": 54,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 165,
+    "name": "AFB-1-R056 Ballista",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 79,
+      "strike": 76,
+      "agility": 45,
+      "survivability": 76,
+      "speed": 71,
+      "payload": 83,
+      "avionics": 75,
+      "stealth": 38,
+      "endurance": 78,
+      "reliability": 67,
+      "support": 62,
+      "versatility": 71
+    }
+  },
+  {
+    "id": 166,
+    "name": "Anvil-R057 Hammerfall",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 49,
+      "strike": 78,
+      "agility": 37,
+      "survivability": 90,
+      "speed": 51,
+      "payload": 79,
+      "avionics": 61,
+      "stealth": 30,
+      "endurance": 84,
+      "reliability": 73,
+      "support": 61,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 167,
+    "name": "Barracuda-R058 Riptide",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 52,
+      "strike": 81,
+      "agility": 34,
+      "survivability": 100,
+      "speed": 54,
+      "payload": 76,
+      "avionics": 65,
+      "stealth": 33,
+      "endurance": 75,
+      "reliability": 74,
+      "support": 61,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 168,
+    "name": "X-02-R059 Dragonheart",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 61,
+      "survivability": 66,
+      "speed": 81,
+      "payload": 70,
+      "avionics": 77,
+      "stealth": 36,
+      "endurance": 66,
+      "reliability": 67,
+      "support": 54,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 169,
+    "name": "X-02S-R060 Dreadwing",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 69,
+      "strike": 69,
+      "agility": 67,
+      "survivability": 71,
+      "speed": 68,
+      "payload": 66,
+      "avionics": 71,
+      "stealth": 41,
+      "endurance": 75,
+      "reliability": 71,
+      "support": 66,
+      "versatility": 78
+    }
+  },
+  {
+    "id": 170,
+    "name": "ADF-01-R061 Archangel",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 97,
+      "survivability": 64,
+      "speed": 77,
+      "payload": 55,
+      "avionics": 83,
+      "stealth": 70,
+      "endurance": 62,
+      "reliability": 65,
+      "support": 59,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 171,
+    "name": "ADFX-01-R062 Excalibur",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 73,
+      "strike": 70,
+      "agility": 45,
+      "survivability": 76,
+      "speed": 65,
+      "payload": 83,
+      "avionics": 67,
+      "stealth": 32,
+      "endurance": 78,
+      "reliability": 66,
+      "support": 62,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 172,
+    "name": "ADF-11F-R063 Nevermore",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 100,
+      "survivability": 63,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 64,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 173,
+    "name": "CFA-44-R064 Alucard",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 70,
+      "strike": 76,
+      "agility": 43,
+      "survivability": 76,
+      "speed": 71,
+      "payload": 89,
+      "avionics": 84,
+      "stealth": 38,
+      "endurance": 78,
+      "reliability": 67,
+      "support": 62,
+      "versatility": 71
+    }
+  },
+  {
+    "id": 174,
+    "name": "ASF-X-R065 Raijin",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 100,
+      "survivability": 58,
+      "speed": 68,
+      "payload": 48,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 54,
+      "reliability": 70,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 175,
+    "name": "XFA-27-R066 Zenith",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 69,
+      "strike": 69,
+      "agility": 67,
+      "survivability": 71,
+      "speed": 68,
+      "payload": 66,
+      "avionics": 71,
+      "stealth": 41,
+      "endurance": 75,
+      "reliability": 71,
+      "support": 66,
+      "versatility": 78
+    }
+  },
+  {
+    "id": 176,
+    "name": "XFA-33-R067 Ragnarok",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 97,
+      "survivability": 64,
+      "speed": 77,
+      "payload": 55,
+      "avionics": 83,
+      "stealth": 70,
+      "endurance": 62,
+      "reliability": 65,
+      "support": 59,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 177,
+    "name": "XR-45-R068 Glass Falcon",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 100,
+      "survivability": 58,
+      "speed": 68,
+      "payload": 48,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 54,
+      "reliability": 70,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 178,
+    "name": "YR-99-R069 Zephyr",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 69,
+      "strike": 57,
+      "agility": 85,
+      "survivability": 62,
+      "speed": 71,
+      "payload": 51,
+      "avionics": 67,
+      "stealth": 41,
+      "endurance": 63,
+      "reliability": 71,
+      "support": 58,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 179,
+    "name": "YR-302-R070 Firecrest",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 55,
+      "strike": 84,
+      "agility": 34,
+      "survivability": 100,
+      "speed": 57,
+      "payload": 76,
+      "avionics": 69,
+      "stealth": 36,
+      "endurance": 75,
+      "reliability": 75,
+      "support": 61,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 180,
+    "name": "GAF-1-R071 Lycan",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 73,
+      "strike": 70,
+      "agility": 45,
+      "survivability": 76,
+      "speed": 65,
+      "payload": 83,
+      "avionics": 67,
+      "stealth": 32,
+      "endurance": 78,
+      "reliability": 66,
+      "support": 62,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 181,
+    "name": "F-16X-R072 Copperhead",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 85,
+      "survivability": 62,
+      "speed": 68,
+      "payload": 51,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 63,
+      "reliability": 70,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 182,
+    "name": "F-4X-R073 Hollow Knight",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 67,
+      "strike": 73,
+      "agility": 43,
+      "survivability": 76,
+      "speed": 68,
+      "payload": 89,
+      "avionics": 80,
+      "stealth": 35,
+      "endurance": 78,
+      "reliability": 67,
+      "support": 62,
+      "versatility": 68
+    }
+  },
+  {
+    "id": 183,
+    "name": "F/A-18X-R074 Tidebreaker",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 72,
+      "strike": 72,
+      "agility": 63,
+      "survivability": 71,
+      "speed": 71,
+      "payload": 66,
+      "avionics": 75,
+      "stealth": 44,
+      "endurance": 66,
+      "reliability": 71,
+      "support": 75,
+      "versatility": 81
+    }
+  },
+  {
+    "id": 184,
+    "name": "F-22X-R075 Onyx Talon",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 70,
+      "strike": 62,
+      "agility": 100,
+      "survivability": 63,
+      "speed": 71,
+      "payload": 55,
+      "avionics": 76,
+      "stealth": 64,
+      "endurance": 62,
+      "reliability": 63,
+      "support": 59,
+      "versatility": 64
+    }
+  },
+  {
+    "id": 185,
+    "name": "F-35X-R076 Stormglass",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 97,
+      "survivability": 64,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 64,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 186,
+    "name": "F-111X-R077 Faultline",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 79,
+      "strike": 76,
+      "agility": 45,
+      "survivability": 76,
+      "speed": 71,
+      "payload": 83,
+      "avionics": 75,
+      "stealth": 38,
+      "endurance": 78,
+      "reliability": 67,
+      "support": 62,
+      "versatility": 71
+    }
+  },
+  {
+    "id": 187,
+    "name": "F-8X-R078 Swordfish",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 85,
+      "survivability": 62,
+      "speed": 68,
+      "payload": 51,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 63,
+      "reliability": 70,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 188,
+    "name": "F-104X-R079 Starfall",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 76,
+      "strike": 51,
+      "agility": 67,
+      "survivability": 67,
+      "speed": 84,
+      "payload": 61,
+      "avionics": 81,
+      "stealth": 39,
+      "endurance": 66,
+      "reliability": 68,
+      "support": 54,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 189,
+    "name": "MiG-31X-R080 Glacier Hound",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 79,
+      "strike": 54,
+      "agility": 61,
+      "survivability": 66,
+      "speed": 87,
+      "payload": 70,
+      "avionics": 84,
+      "stealth": 42,
+      "endurance": 66,
+      "reliability": 69,
+      "support": 54,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 190,
+    "name": "Su-47X-R081 Ravenwing",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 85,
+      "survivability": 62,
+      "speed": 68,
+      "payload": 51,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 63,
+      "reliability": 70,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 191,
+    "name": "YF-23X-R082 Silken Shadow",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 97,
+      "survivability": 64,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 64,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 192,
+    "name": "AV-8X-R083 Harrier Hawk",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 64,
+      "strike": 84,
+      "agility": 36,
+      "survivability": 90,
+      "speed": 57,
+      "payload": 79,
+      "avionics": 69,
+      "stealth": 36,
+      "endurance": 75,
+      "reliability": 75,
+      "support": 61,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 193,
+    "name": "XF-101-R084 Windrazor",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 85,
+      "survivability": 62,
+      "speed": 68,
+      "payload": 51,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 63,
+      "reliability": 70,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 194,
+    "name": "XF-102-R085 Cerberus",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 67,
+      "strike": 73,
+      "agility": 43,
+      "survivability": 76,
+      "speed": 68,
+      "payload": 89,
+      "avionics": 80,
+      "stealth": 35,
+      "endurance": 78,
+      "reliability": 67,
+      "support": 62,
+      "versatility": 68
+    }
+  },
+  {
+    "id": 195,
+    "name": "XF-103-R086 Umbra",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 87,
+      "survivability": 74,
+      "speed": 77,
+      "payload": 55,
+      "avionics": 83,
+      "stealth": 70,
+      "endurance": 62,
+      "reliability": 65,
+      "support": 59,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 196,
+    "name": "XF-104-R087 Cyclone",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 85,
+      "survivability": 62,
+      "speed": 68,
+      "payload": 51,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 63,
+      "reliability": 70,
+      "support": 58,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 197,
+    "name": "XF-105-R088 Behemoth",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 67,
+      "strike": 73,
+      "agility": 43,
+      "survivability": 76,
+      "speed": 68,
+      "payload": 89,
+      "avionics": 80,
+      "stealth": 35,
+      "endurance": 78,
+      "reliability": 67,
+      "support": 62,
+      "versatility": 68
+    }
+  },
+  {
+    "id": 198,
+    "name": "XF-106-R089 Astra",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 79,
+      "strike": 54,
+      "agility": 61,
+      "survivability": 66,
+      "speed": 87,
+      "payload": 70,
+      "avionics": 84,
+      "stealth": 42,
+      "endurance": 66,
+      "reliability": 69,
+      "support": 54,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 199,
+    "name": "XF-107-R090 Hydra",
+    "role": "Multirole",
+    "stats": {
+      "air_combat": 66,
+      "strike": 66,
+      "agility": 67,
+      "survivability": 71,
+      "speed": 65,
+      "payload": 66,
+      "avionics": 67,
+      "stealth": 38,
+      "endurance": 75,
+      "reliability": 70,
+      "support": 66,
+      "versatility": 75
+    }
+  },
+  {
+    "id": 200,
+    "name": "XF-108-R091 Penumbra",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 97,
+      "survivability": 64,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 64,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 201,
+    "name": "XF-109-R092 Wraithborn",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 76,
+      "strike": 68,
+      "agility": 87,
+      "survivability": 74,
+      "speed": 77,
+      "payload": 55,
+      "avionics": 83,
+      "stealth": 70,
+      "endurance": 62,
+      "reliability": 65,
+      "support": 59,
+      "versatility": 70
+    }
+  },
+  {
+    "id": 202,
+    "name": "XF-110-R093 Imperator",
+    "role": "Heavy",
+    "stats": {
+      "air_combat": 64,
+      "strike": 70,
+      "agility": 43,
+      "survivability": 79,
+      "speed": 65,
+      "payload": 83,
+      "avionics": 67,
+      "stealth": 32,
+      "endurance": 78,
+      "reliability": 66,
+      "support": 71,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 203,
+    "name": "F-20-R094 Tigerfang",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 78,
+      "survivability": 58,
+      "speed": 65,
+      "payload": 45,
+      "avionics": 59,
+      "stealth": 35,
+      "endurance": 61,
+      "reliability": 69,
+      "support": 56,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 204,
+    "name": "F-106-R095 Delta Ghost",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 57,
+      "survivability": 61,
+      "speed": 81,
+      "payload": 61,
+      "avionics": 77,
+      "stealth": 36,
+      "endurance": 60,
+      "reliability": 67,
+      "support": 52,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 205,
+    "name": "F-102-R096 Arrowhead",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 52,
+      "strike": 81,
+      "agility": 37,
+      "survivability": 89,
+      "speed": 54,
+      "payload": 79,
+      "avionics": 65,
+      "stealth": 33,
+      "endurance": 84,
+      "reliability": 74,
+      "support": 61,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 206,
+    "name": "F-105-R097 Thunderforge",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 67,
+      "strike": 59,
+      "agility": 91,
+      "survivability": 68,
+      "speed": 68,
+      "payload": 55,
+      "avionics": 72,
+      "stealth": 61,
+      "endurance": 62,
+      "reliability": 62,
+      "support": 59,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 207,
+    "name": "F-117-R098 Dark Lantern",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 93,
+      "survivability": 56,
+      "speed": 68,
+      "payload": 45,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 52,
+      "reliability": 70,
+      "support": 56,
+      "versatility": 62
+    }
+  },
+  {
+    "id": 208,
+    "name": "Su-47-R099 Night Berkut",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 76,
+      "strike": 51,
+      "agility": 60,
+      "survivability": 61,
+      "speed": 84,
+      "payload": 55,
+      "avionics": 72,
+      "stealth": 39,
+      "endurance": 69,
+      "reliability": 68,
+      "support": 52,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 209,
+    "name": "MiG-25-R100 Ice Arrow",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 46,
+      "strike": 75,
+      "agility": 34,
+      "survivability": 100,
+      "speed": 48,
+      "payload": 76,
+      "avionics": 57,
+      "stealth": 27,
+      "endurance": 75,
+      "reliability": 72,
+      "support": 61,
+      "versatility": 52
+    }
+  },
+  {
+    "id": 210,
+    "name": "MiG-35-R101 Stormwolf",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 70,
+      "strike": 62,
+      "agility": 81,
+      "survivability": 78,
+      "speed": 71,
+      "payload": 55,
+      "avionics": 76,
+      "stealth": 64,
+      "endurance": 62,
+      "reliability": 63,
+      "support": 59,
+      "versatility": 64
+    }
+  },
+  {
+    "id": 211,
+    "name": "J-16-R102 Crimson Crane",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 69,
+      "strike": 57,
+      "agility": 75,
+      "survivability": 60,
+      "speed": 71,
+      "payload": 48,
+      "avionics": 67,
+      "stealth": 41,
+      "endurance": 61,
+      "reliability": 71,
+      "support": 56,
+      "versatility": 65
+    }
+  },
+  {
+    "id": 212,
+    "name": "J-35-R103 Moon Crane",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 70,
+      "strike": 45,
+      "agility": 63,
+      "survivability": 62,
+      "speed": 78,
+      "payload": 52,
+      "avionics": 73,
+      "stealth": 33,
+      "endurance": 60,
+      "reliability": 66,
+      "support": 52,
+      "versatility": 52
+    }
+  },
+  {
+    "id": 213,
+    "name": "Tejas-R104 Sun Kite",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 58,
+      "strike": 78,
+      "agility": 36,
+      "survivability": 89,
+      "speed": 51,
+      "payload": 79,
+      "avionics": 61,
+      "stealth": 30,
+      "endurance": 75,
+      "reliability": 73,
+      "support": 61,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 214,
+    "name": "JF-17-R105 Thunder Kite",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 73,
+      "strike": 65,
+      "agility": 94,
+      "survivability": 67,
+      "speed": 74,
+      "payload": 55,
+      "avionics": 80,
+      "stealth": 67,
+      "endurance": 62,
+      "reliability": 64,
+      "support": 59,
+      "versatility": 67
+    }
+  },
+  {
+    "id": 215,
+    "name": "Mirage-R106 Sand Viper",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 63,
+      "strike": 51,
+      "agility": 78,
+      "survivability": 58,
+      "speed": 65,
+      "payload": 45,
+      "avionics": 59,
+      "stealth": 35,
+      "endurance": 61,
+      "reliability": 69,
+      "support": 56,
+      "versatility": 59
+    }
+  },
+  {
+    "id": 216,
+    "name": "Saab-R107 Dragonfly",
+    "role": "Interceptor",
+    "stats": {
+      "air_combat": 73,
+      "strike": 48,
+      "agility": 57,
+      "survivability": 61,
+      "speed": 81,
+      "payload": 61,
+      "avionics": 77,
+      "stealth": 36,
+      "endurance": 60,
+      "reliability": 67,
+      "support": 52,
+      "versatility": 55
+    }
+  },
+  {
+    "id": 217,
+    "name": "Saab-R108 Northwind",
+    "role": "Armored",
+    "stats": {
+      "air_combat": 52,
+      "strike": 81,
+      "agility": 37,
+      "survivability": 89,
+      "speed": 54,
+      "payload": 79,
+      "avionics": 65,
+      "stealth": 33,
+      "endurance": 84,
+      "reliability": 74,
+      "support": 61,
+      "versatility": 58
+    }
+  },
+  {
+    "id": 218,
+    "name": "A-7-R109 Sea Hammer",
+    "role": "Stealth",
+    "stats": {
+      "air_combat": 67,
+      "strike": 59,
+      "agility": 91,
+      "survivability": 68,
+      "speed": 68,
+      "payload": 55,
+      "avionics": 72,
+      "stealth": 61,
+      "endurance": 62,
+      "reliability": 62,
+      "support": 59,
+      "versatility": 61
+    }
+  },
+  {
+    "id": 219,
+    "name": "F-2-R110 Blue Falcon",
+    "role": "Agile",
+    "stats": {
+      "air_combat": 66,
+      "strike": 54,
+      "agility": 93,
+      "survivability": 56,
+      "speed": 68,
+      "payload": 45,
+      "avionics": 63,
+      "stealth": 38,
+      "endurance": 52,
+      "reliability": 70,
+      "support": 56,
+      "versatility": 62
+    }
+  }
+]

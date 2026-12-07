@@ -1,0 +1,17 @@
+import json, pathlib
+p=pathlib.Path('data'); c=json.loads((p/'catalog.json').read_text()); variants=json.loads((p/'secret_variants.json').read_text()); attrs=['air_combat','strike','agility','survivability','speed','payload','avionics','stealth','endurance','reliability','support','versatility']
+roles={'Agile':[5,-4,15,-3,4,-4,0,0,-4,3,0,1],'Interceptor':[12,-10,1,0,17,0,5,-2,2,0,-4,-6],'Heavy':[3,12,-7,6,1,10,4,-6,9,-1,2,4],'Armored':[-12,20,-12,16,-13,9,-2,-8,8,6,1,-6],'Stealth':[9,4,8,1,7,0,13,26,2,-4,1,3],'Multirole':[5,8,4,2,1,2,4,0,2,3,6,14]}
+def calc(plane,role,rarity):
+ _,h,pay,slots,ev=plane; q=rarity*3; b=[52+q,49+q,42+ev*1.4,40+h*.22,55+q,25+pay*3,48+q*1.3,29+q,42+pay*1.8,67+q*.3,48+slots*2,52+q]; return {k:max(15,min(98,round(v+d))) for k,v,d in zip(attrs,b,roles[role])}
+rows=[]
+for i,plane in enumerate(c['planes']):rows.append({'id':i,'name':plane[0],'role':c['roles'][i],'stats':calc(plane,c['roles'][i],c['rarity'][i])})
+# Keep secret variants derived from parents, with specialized boosts and tradeoffs.
+effects={'energy':'endurance','evade':'agility','lock':'avionics','damage':'air_combat','assist':'support','scan':'avionics','fuel':'endurance','guard':'survivability','heal':'survivability','equipment':'versatility'}
+for j,v in enumerate(variants):
+ a=v['attributes']; base=rows[v['parent_id']]['stats'].copy(); original=c['planes'][v['parent_id']]; base['survivability']+=round((a['hull']-original[1])*.22);base['payload']+=(a['payload']-original[2])*3;base['agility']+=round((a['evasion']-original[4])*1.4); base['reliability']-=3; base['avionics']+=3; base[effects[v['ability']['effect']]]+=9; base={k:max(15,min(100,n)) for k,n in base.items()}; rows.append({'id':len(c['planes'])+j,'name':v['designation']+' '+v['nickname'],'role':v['role'],'stats':base})
+(p/'card_stats.json').write_text(json.dumps(rows,indent=2)+'\n')
+# Reusable vector artwork: neutral silhouettes per abstract role; intentionally not aircraft-specific.
+art=pathlib.Path('art'); art.mkdir(exist_ok=True)
+paths={'Agile':'M160 12 170 61 186 82 274 140 274 151 182 128 181 169 207 190 207 196 169 184 160 200 151 184 113 196 113 190 139 169 138 128 46 151 46 140 134 82 150 61Z','Interceptor':'M160 8 175 74 275 137 276 154 181 134 182 173 215 190 215 198 171 185 160 205 149 185 105 198 105 190 138 173 139 134 44 154 45 137 145 74Z','Heavy':'M160 16 180 65 190 86 292 130 292 151 191 141 190 175 222 191 222 202 174 191 160 210 146 191 98 202 98 191 130 175 129 141 28 151 28 130 130 86 140 65Z','Armored':'M160 14 174 52 178 99 300 107 300 144 178 135 179 172 220 180 220 199 170 193 160 205 150 193 100 199 100 180 141 172 142 135 20 144 20 107 142 99 146 52Z','Stealth':'M160 8 310 145 231 141 209 175 179 157 160 202 141 157 111 175 89 141 10 145Z','Multirole':'M160 12 173 60 184 83 284 130 284 149 185 136 182 173 207 190 207 200 170 188 160 207 150 188 113 200 113 190 138 173 135 136 36 149 36 130 136 83 147 60Z'}
+for role,path in paths.items():
+ (art/(role.lower()+'.svg')).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220"><rect width="320" height="220" rx="8" fill="#102435"/><g stroke="#315168" opacity=".5"><path d="M0 55H320M0 110H320M0 165H320M80 0V220M160 0V220M240 0V220"/><circle cx="160" cy="110" r="95" fill="none"/></g><path d="{path}" stroke="#7dd3fc" stroke-width="2" fill="#244b65"/><path d="M160 25V185" stroke="#9acfe5" stroke-dasharray="4 5" opacity=".5"/><ellipse cx="160" cy="62" rx="7" ry="21" fill="#75adc8" opacity=".75"/></svg>')

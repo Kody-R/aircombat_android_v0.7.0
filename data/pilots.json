@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Viper 1",
+    "effect": "accuracy"
+  },
+  {
+    "name": "Falcon 1",
+    "effect": "guard"
+  },
+  {
+    "name": "Rook 1",
+    "effect": "energy"
+  },
+  {
+    "name": "Hawk 1",
+    "effect": "accuracy"
+  },
+  {
+    "name": "Echo 1",
+    "effect": "guard"
+  },
+  {
+    "name": "Nova 1",
+    "effect": "energy"
+  },
+  {
+    "name": "Viper 2",
+    "effect": "accuracy"
+  },
+  {
+    "name": "Falcon 2",
+    "effect": "guard"
+  },
+  {
+    "name": "Rook 2",
+    "effect": "energy"
+  },
+  {
+    "name": "Hawk 2",
+    "effect": "accuracy"
+  },
+  {
+    "name": "Echo 2",
+    "effect": "guard"
+  },
+  {
+    "name": "Nova 2",
+    "effect": "energy"
+  },
+  {
+    "name": "Viper 3",
+    "effect": "accuracy"
+  },
+  {
+    "name": "Falcon 3",
+    "effect": "guard"
+  },
+  {
+    "name": "Rook 3",
+    "effect": "energy"
+  },
+  {
+    "name": "Hawk 3",
+    "effect": "accuracy"
+  },
+  {
+    "name": "Echo 3",
+    "effect": "guard"
+  },
+  {
+    "name": "Nova 3",
+    "effect": "energy"
+  },
+  {
+    "name": "Viper 4",
+    "effect": "accuracy"
+  },
+  {
+    "name": "Falcon 4",
+    "effect": "guard"
+  },
+  {
+    "name": "Rook 4",
+    "effect": "energy"
+  },
+  {
+    "name": "Hawk 4",
+    "effect": "accuracy"
+  },
+  {
+    "name": "Echo 4",
+    "effect": "guard"
+  },
+  {
+    "name": "Nova 4",
+    "effect": "energy"
+  },
+  {
+    "name": "Viper 5",
+    "effect": "accuracy"
+  },
+  {
+    "name": "Falcon 5",
+    "effect": "guard"
+  },
+  {
+    "name": "Rook 5",
+    "effect": "energy"
+  },
+  {
+    "name": "Hawk 5",
+    "effect": "accuracy"
+  },
+  {
+    "name": "Echo 5",
+    "effect": "guard"
+  },
+  {
+    "name": "Nova 5",
+    "effect": "energy"
+  }
+]

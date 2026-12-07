@@ -1,0 +1,142 @@
+[
+  {
+    "id": 0,
+    "name": "Barrel Roll",
+    "effect": "evade",
+    "power": 15,
+    "price": 250
+  },
+  {
+    "id": 1,
+    "name": "High Yo-Yo",
+    "effect": "energy",
+    "power": 20,
+    "price": 285
+  },
+  {
+    "id": 2,
+    "name": "Immelmann",
+    "effect": "focus",
+    "power": 25,
+    "price": 320
+  },
+  {
+    "id": 3,
+    "name": "Split-S",
+    "effect": "range",
+    "power": 30,
+    "price": 355
+  },
+  {
+    "id": 4,
+    "name": "Cobra",
+    "effect": "evade",
+    "power": 35,
+    "price": 390
+  },
+  {
+    "id": 5,
+    "name": "Herbst Maneuver",
+    "effect": "energy",
+    "power": 15,
+    "price": 425
+  },
+  {
+    "id": 6,
+    "name": "Break Turn",
+    "effect": "evade",
+    "power": 20,
+    "price": 460
+  },
+  {
+    "id": 7,
+    "name": "Energy Recovery",
+    "effect": "energy",
+    "power": 25,
+    "price": 495
+  },
+  {
+    "id": 8,
+    "name": "Wingman Cover",
+    "effect": "evade",
+    "power": 30,
+    "price": 530
+  },
+  {
+    "id": 9,
+    "name": "Formation Shift",
+    "effect": "focus",
+    "power": 35,
+    "price": 565
+  },
+  {
+    "id": 10,
+    "name": "Phantom Step",
+    "effect": "evade",
+    "power": 15,
+    "price": 600
+  },
+  {
+    "id": 11,
+    "name": "Reserve Burst",
+    "effect": "energy",
+    "power": 20,
+    "price": 635
+  },
+  {
+    "id": 12,
+    "name": "Guardian Arc",
+    "effect": "focus",
+    "power": 25,
+    "price": 670
+  },
+  {
+    "id": 13,
+    "name": "Focus Pulse",
+    "effect": "range",
+    "power": 30,
+    "price": 705
+  },
+  {
+    "id": 14,
+    "name": "Second Wind",
+    "effect": "evade",
+    "power": 35,
+    "price": 740
+  },
+  {
+    "id": 15,
+    "name": "Silver Shield",
+    "effect": "energy",
+    "power": 15,
+    "price": 775
+  },
+  {
+    "id": 16,
+    "name": "Quick Reset",
+    "effect": "evade",
+    "power": 20,
+    "price": 810
+  },
+  {
+    "id": 17,
+    "name": "Ace Rhythm",
+    "effect": "energy",
+    "power": 25,
+    "price": 845
+  },
+  {
+    "id": 18,
+    "name": "Overwatch Pulse",
+    "effect": "evade",
+    "power": 30,
+    "price": 880
+  },
+  {
+    "id": 19,
+    "name": "Last Stand",
+    "effect": "focus",
+    "power": 35,
+    "price": 915
+  }
+]
