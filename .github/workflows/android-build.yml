@@ -1,0 +1,67 @@
+name: Native Android APK
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install Android SDK components
+        run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - name: Verify transfer manifest and assets
+        run: python3 tools/verify-transfer.py
+      - name: Reference integrity and tests
+        working-directory: reference/transfer-kit
+        run: python3 -m unittest discover -s tests -v
+      - name: Restore optional persistent development signing key
+        if: github.event_name != 'pull_request'
+        env:
+          DEBUG_KEYSTORE_B64: ${{ secrets.AIRCOMBAT_DEBUG_KEYSTORE_BASE64 }}
+        shell: bash
+        run: |
+          if [ -n "$DEBUG_KEYSTORE_B64" ]; then
+            mkdir -p "$HOME/.android"
+            umask 077
+            printf '%s' "$DEBUG_KEYSTORE_B64" | base64 --decode > "$HOME/.android/debug.keystore"
+            keytool -list -keystore "$HOME/.android/debug.keystore" -storepass android -alias androiddebugkey >/dev/null
+          else
+            echo 'No persistent key supplied; using runner-generated debug key.'
+          fi
+      - name: Test domain and compile debug APK
+        run: bash ./gradlew --no-daemon :domain:test :app:lintDebug :app:assembleDebug
+      - name: APK signing verification
+        run: '"$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs app/build/outputs/apk/debug/app-debug.apk'
+      - name: Stage APK artifact
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk dist/AirCombat-Native-v0.4.0-debug.apk
+          cd dist
+          sha256sum AirCombat-Native-v0.4.0-debug.apk > SHA256SUMS.txt
+          echo '### AirCombat Native v0.4.0' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Download the AirCombat-Native-v0.4.0-debug artifact below to install the APK.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Export an in-game career backup before updating unless signing keys match.' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v6
+        with:
+          name: AirCombat-Native-v0.4.0-debug
+          path: dist/
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: verification-reports
+          path: |
+            domain/build/reports/tests/
+            app/build/reports/
+          if-no-files-found: warn

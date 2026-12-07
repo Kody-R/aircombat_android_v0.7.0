@@ -1,47 +1,49 @@
-# AirCombat: Tactical Command — Card Command v0.7.0
+# AirCombat: Tactical Command — Native Android v0.4.0
 
-Android / Godot 4.7 target / Compatibility renderer / offline / landscape. This is an **uncompiled source release**. No APK is included. The latest source actually available for this build was Android v0.5.0; v0.6.0 assets from the separate development workspace were not available. The original five data files are unmodified. This release adds six reusable role silhouettes, not individual aircraft artwork, and a new UI theme.
+An offline, native Android aviation collectible card strategy game rebuilt from the supplied Card Command v0.7.0 transfer kit. Kotlin + Jetpack Compose + Material 3; no game engine, manual combat, or action points.
 
-## Play
+## Quick start
 
-1. Open `project.godot` in Godot and press F5.
-2. Select Campaign, Theater Command, repeatable patrol, or a practice Aircraft Duel.
-3. At the deployment preview, select the leader (Hangar), change weapon and equipment slots (Edit loadout), or assign wingmen, pilot, support and maneuvers (Squadron / cards). Each new career has basic pilot/support/maneuver cards in its inventory, which can be selected in the squadron menu.
-4. Review the mission weights, adjusted card ratings, phase success chances and total success probability. Shared inventory, slots, compatibility and airframe condition are validated before simulation.
-5. Select **SIMULATE MISSION**. No AP, manual weapon firing, range controls or interactive flight. Reveal five already-resolved phase cards or choose Instant debrief. Rewards and damage are applied once, before the reveal screen.
-6. Repair, improve the loadout, buy packs, research variants and repeat. Practice duels use a stock opposing aircraft, one player aircraft and no persistent rewards, damage or progression.
+**GitHub (recommended):** extract the ZIP, upload the contents of this directory (including `.github`) into your existing GitHub repository. Open Actions → Native Android APK → Run workflow (or push a commit). When the job succeeds, download the `AirCombat-Native-v0.4.0-debug` artifact, extract it, and install the APK on the Galaxy A16. A debug APK is not included in this ZIP and the workflow has not been executed here.
 
-## Simulation design
+**Android Studio:** install JDK 17 and Android SDK Platform 35 / Build Tools 35.0.0. Before opening the project, run the wrapper bootstrap once (Windows: `gradlew.bat --version` from Command Prompt; Linux: `bash ./gradlew --version`). Open this directory as the Android Studio project, set Gradle JDK to 17, sync, and Run on an Android device. For details see [INSTALL.md](INSTALL.md).
 
-All 220 aircraft use fictional 1–100 ratings for air combat, strike, agility, survivability, speed, payload, avionics, stealth, endurance, reliability, support and versatility. `data/card_stats.json` is editable; `tools/generate_card_stats.py` rebuilds it deterministically from the original catalog and variant definitions. Regeneration overwrites custom ratings. These are abstract game ratings and do not represent actual aircraft capabilities. Original physical loadout capacity and hull use the existing catalog units, not the normalized ratings.
+## What is playable in v0.4.0
 
-- Each weapon modifies air and/or strike ratings based on its existing abstract card attributes. All ten equipment families add or modify ratings. Pilots, support, maneuvers, classified abilities, upgrades, mastery, aircraft condition and formations contribute deterministic passive modifiers. Pilot/support/maneuver effects apply to the leader; wingmen have separate aircraft/loadouts. Ratings may reach 115 after bonuses; squadron ratings may exceed that with formation and squadron bonuses.
-- A squadron combines 65% of its best rating, 35% of its average rating, plus 3 per additional aircraft for each attribute. Arrow, Shield and Reserve give small specialized bonuses; Balanced is neutral.
-- 13 scoring profiles cover all 11 dynamic operation types, ordinary air/ground campaign profiles and practice duels. All 50 existing mission entries remain accessible via sequential unlock. Replay uses campaign metadata but grants no repeat first-clear aircraft reward. Campaign rival metadata affects challenge; dynamic rivals retain their progression. Environmental effects use a flat rating penalty.
-- Five independent phases use weighted card scores, challenge scores and a bounded logistic probability. Three or more phase successes win. Preview uses exact Poisson-binomial probability, not a mean of phase chances. Damage is generated from failed phases, survivability and random exposure. Success ranks are B/A/S for 3/4/5 phases; D otherwise. No manual combat inputs affect outcomes; reveal order cannot alter the result.
-- **Provisional simplifications:** all mission types share the five-phase victory rule (different weights), and the opposing deck in practice is a stock aircraft only. No full rival deck builder, distinct phase-triggered card animation, squadron-vs-squadron AI deck mode, tournament brackets, or individual aircraft artwork. No specialized physical modeling. Balance needs device playtesting.
+- Command Center, searchable 400-card collection with ownership labels, aircraft details, all 12 base ratings, full classified dossiers, base-stat side-by-side comparison, role artwork.
+- Squadron Hangar with leader and up to three distinct owned wingmen, per-aircraft loadouts, shared inventory validation, and compatible weapons/equipment, payload/slots/inventory validation, passive pilot/support/maneuver selection, condition and repair, adjusted ratings.
+- Repeatable patrols with exact statistical preview, five-phase automated outcomes, ranks, rewards, damage, mastery and pilot progression. Practice duels against any of 220 aircraft have no career effects.
+- Portrait bottom navigation and landscape navigation rail, adaptive card grid, animated debrief with skip, replay last committed report.
+- Automatic local atomic versioned JSON career saves; user-controlled backup/export and validated restore with pre-import copy.
+- All 50 original campaign missions are playable in sequence and replayable after clearing; all 13 scoring profiles remain in the domain. New career begins with the original F-5E and starter inventory. Upgrades, classified unlocks and dynamic theater remain staged for later releases.
 
-## Save compatibility
+- Market (retained from v0.2.0): 500-credit three-card supply packs with persistent sequential reveal, 12-offer rotating aircraft dealership, direct purchase of 180 non-aircraft cards, protected duplicate recycling, and immediate use of acquired aircraft and cards in the Hangar. Original economy formulas retained. Dealer rotation uses Kotlin RNG seeded by sorties+2026, not identical Godot seed output.
+- Native emergency recovery: only if every owned aircraft is grounded and no full repair is affordable, restore the active aircraft to one hull for free. This deliberate new rule prevents softlocks.
+- Settings is accessible via the gear in the header. Existing native v0.1.0 and v0.2.0 saves load without destructive migration; the optional last_pack field is saved only after a purchase.
 
-Existing `user://career.json` is loaded and new schema/history fields initialized. A copy is attempted at `user://career.pre-v070.json` for older schemas. Save updates use a temporary file and rename. The Android package identifier remains `com.aircombat.tacticalcommand`, version code 7. Upgrade installation depends on using the same signing key; a GitHub-generated debug APK may have a different key, so back up your old save before uninstalling or replacing the old app. The legacy v0.5.0 archive is not modified. Migration and device behavior are not runtime-tested.
+## Squadron Command (retained from v0.3.0)
 
-## Build a debug APK on Windows (recommended local route)
+- Choose up to four owned aircraft in Hangar. Assign one leader and up to three distinct wingmen; promote a wingman to leader by swapping positions, or select a reserve aircraft. Edit and repair each aircraft independently without changing the leader.
+- Choose Balanced, Arrow (+4 air combat), Shield (+4 survivability), or Reserve (+4 endurance). Original squad score: 0.65 × max + 0.35 × mean + 3 × (size − 1), plus formation bonus; no squad-level clamp. Pilot/support/maneuvers apply only to the leader; classified abilities apply per aircraft.
+- Shared inventory counts all deployed weapons and equipment. Drafts may temporarily contain shortages (e.g., inherited default loadouts), but mission launch is blocked until resolved. Buying extra copies or editing individual loadouts resolves shortages. Recycling preserves individual saved loadouts and current squadron allocations. Reserve aircraft do not consume deployed inventory.
+- Save/load three presets A/B/C. Presets intentionally store only wingmen, formation and passive crew, as in the reference. They do not store leader, individual loadouts or condition; loading a preset containing the current leader is rejected until another leader is chosen. Preset overwrite confirmation and clearing are available.
+- Repeatable patrols now use the whole squadron. Five-phase forecast and debrief show every deployed aircraft; each records a sortie and damage, and surviving aircraft gain wins when the mission succeeds. Rewards and pilot wins occur once per successful mission. Practice duels require removing all wingmen and do not change career.
+- Prior native save envelope and package ID retained; versionCode 4. Multi-aircraft debriefs add optional fields to the existing save and preserve the original leader fields. Export a backup before upgrading; older builds do not support squadron saves.
 
-1. Install Godot 4.7 (or the matching available stable Godot 4.x editor compatible with this project) and its corresponding Android export templates via Editor > Manage Export Templates.
-2. Install JDK 17 and Android Studio / command-line SDK tools. Install Android SDK Platform 35/36 and Build Tools 35.0.0/36.0.0 or the versions requested by your Godot editor.
-3. In Godot **Editor > Editor Settings > Export > Android**, configure Java SDK Path and Android SDK Path. If needed create a debug keystore (Godot may create one automatically). In **Project > Export**, select Android. Keep Debug enabled and ARM64 checked.
-4. Export to `build/aircombat-v0.7.0-debug.apk`. If the build errors, check the Godot editor/export template versions, SDK tools and Java path. The included preset is for debug export; signed production distribution is not configured.
-5. Copy the APK to your Galaxy A16 and open it. Android may ask to allow installation from that source. Or use `adb install -r build/aircombat-v0.7.0-debug.apk` with developer options enabled. A signature mismatch means the installed app was signed with another key; do not uninstall until you have backed up any important save.
+## Campaign Command (new in v0.4.0)
 
-## Build using GitHub Actions
+- Missions → Open campaign: ten chapters, five original missions each, sequential unlocks, replay of cleared missions and chapter progress. Inspect locked missions without deploying them.
+- Mission challenge follows the original index/5 scaling, contacts, global difficulty, ace/rival and reinforcement rules. Air, ground and air-ace profiles are preserved; weather applies the original phase penalty. Normal/Hard/Elite persist in the career and also affect patrols; duel difficulty and ordinary rewards do not change.
+- First clear advances the original `chapter` counter and grants the original aircraft reward on eight specific missions. Already-owned rewards grant 10 additional scrap. Replays grant ordinary victory rewards but never repeat a first-clear grant. Surviving aircraft receive ranked wins on successful campaign missions.
+- New optional `campaign_records` map stores per-mission attempts, wins, best rank, last rank and last difficulty. Campaign reward details are included in the saved last result. All progress, rewards, damage and records commit together before debrief animation.
+- Save schema 1 and package identity remain unchanged. Older native saves do not need a destructive migration. Do not downgrade after playing the campaign; export a backup first.
 
-Create a repository and upload the **contents** of this extracted project folder, including hidden `.github/workflows/android.yml`, so `project.godot` is at the repository root. Open Actions > AirCombat Android APK > Run workflow. The optional Godot release tag defaults to `4.7-stable`; choose a published compatible stable release if that tag is unavailable. The workflow downloads the corresponding editor and templates, configures Android SDK and Java, runs portable tests plus Godot headless simulation tests, exports, verifies the APK signature and uploads the `aircombat-v0.7.0-debug-apk` artifact. Download the artifact from a successful workflow and extract the APK. The workflow has not been run here; the exact release tag and SDK configuration must be verified in CI.
+## Verification status
 
-Linux/macOS with Godot, Python 3, unzip and the SDK already configured can also run `bash tools/build_apk.sh`.
+The pure Kotlin domain compiled using the available Kotlin/JVM compiler and passed the supplied four deterministic vectors plus catalog integrity, career transactions, campaign transactions, squadron transactions and economy tests (including 12,000 sampled pack draws). Original Python tests passed (11/11). All 39 manifest-listed files and runtime data projections matched. The Android SDK and Gradle were absent in the build environment, and DNS blocked retrieval of the official wrapper JAR. The ZIP contains the wrapper scripts, pinned distribution configuration and checksum-verifying first-run bootstrap, but **not the official wrapper binary**. The scripts obtain it on a connected machine. The Compose UI, Android integration, APK build, actual phone behavior and GitHub workflow are not verified here. See [docs/VERIFICATION.md](docs/VERIFICATION.md).
 
-## Validation
+## Architecture
 
-- `python tests/test_data.py`: portable catalog, stable IDs, effects, compatibility, artwork existence, mission weight normalization, exact probability reference and manual-combat removal checks.
-- `godot --headless --path . --script res://tests/test_simulation.gd`: actual GDScript simulation test suite (seed determinism, damage, observed probability, modifiers, war state). **Not run here** because Godot was unavailable.
-- Manual tests: clean install, upgrade save, starter patrol, deck changes, compare, practice duel, two-aircraft shared inventory validation, failed mission repair, research unlock, campaign first-clear reward, replay, dynamic operation, restart, airplane mode, touch targets, controller focus, landscape on Galaxy A16.
-- Java is installed in the build environment, but Godot, matching export templates, Android SDK and network access to GitHub are not. No APK or runtime-tested game is claimed. The original game contained fan fictional aircraft; rights review is required before public distribution.
+`:domain` is a pure Kotlin/JVM module with no Android dependency or external runtime libraries. `:app` contains the Android ViewModel, Compose screens, local AtomicFile repository and SAF import/export. All static data is bundled in `app/src/main/assets/data`. The complete unmodified transfer kit is under `reference/transfer-kit`, including the six original JSON files, portable reference implementation, rules, source archives' excerpts and fixtures. The old GDScript is archival only and never compiled or executed by the app. No internet permission is declared.
+
+All 400 card keys, aircraft runtime IDs, classified project IDs and campaign IDs are kept verbatim. Aircraft artwork is a converted role silhouette, not exact individual aircraft art. Third-party fictional content requires rights review before distribution. All gameplay ratings are fictional.

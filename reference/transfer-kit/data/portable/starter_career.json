@@ -1,0 +1,51 @@
+{
+  "schema": 7,
+  "credits": 1500,
+  "owned": [
+    0
+  ],
+  "active": 0,
+  "wins": 0,
+  "sorties": 0,
+  "chapter": 0,
+  "inventory": {
+    "weapons:0": 2,
+    "weapons:7": 1,
+    "equipment:0": 1,
+    "pilots:0": 1,
+    "support:0": 1,
+    "maneuvers:0": 1
+  },
+  "loadouts": {},
+  "scrap": 0,
+  "damage": {},
+  "stats": {},
+  "upgrades": {},
+  "war": {
+    "day": 0,
+    "faction": "Solari",
+    "control": [
+      70,
+      30,
+      50,
+      50,
+      60,
+      40
+    ],
+    "rep": {
+      "Solari": 0,
+      "Verdant": 0
+    },
+    "rivals": {},
+    "history": [],
+    "difficulty": 1
+  },
+  "wingmen": [],
+  "maneuver_deck": [],
+  "pilot": -1,
+  "support_card": -1,
+  "formation": "Balanced",
+  "pilot_wins": {},
+  "squadron_presets": {},
+  "sim_history": []
+}

@@ -1,0 +1,381 @@
+[
+  {
+    "name": "starter_patrol",
+    "decks": [
+      {
+        "id": 0,
+        "slots": [
+          "weapons:7",
+          "weapons:0"
+        ],
+        "damage": 0,
+        "adjustments": {}
+      }
+    ],
+    "formation": "Balanced",
+    "mission": {
+      "kind": "Air superiority",
+      "challenge": 53,
+      "weather": "Clear"
+    },
+    "enemy": null,
+    "expected_decks": [
+      {
+        "id": 0,
+        "stats": {
+          "air_combat": 69.11999999999999,
+          "strike": 51.48,
+          "agility": 74.0,
+          "survivability": 59.0,
+          "speed": 59.0,
+          "payload": 45.0,
+          "avionics": 48.0,
+          "stealth": 29.0,
+          "endurance": 52.0,
+          "reliability": 70.0,
+          "support": 56.0,
+          "versatility": 53.0
+        },
+        "hull": 100,
+        "damage": 0
+      }
+    ],
+    "expected_preview": {
+      "phases": [
+        {
+          "name": "Preparation",
+          "rating": 63.476272,
+          "target": 50,
+          "probability": 0.7545489595404317
+        },
+        {
+          "name": "Initial contact",
+          "rating": 60.852272,
+          "target": 53,
+          "probability": 0.6579914048640283
+        },
+        {
+          "name": "Primary objective",
+          "rating": 64.5004,
+          "target": 56,
+          "probability": 0.6700401524531396
+        },
+        {
+          "name": "Objective resolution",
+          "rating": 63.220272,
+          "target": 54,
+          "probability": 0.6831651562733867
+        },
+        {
+          "name": "Recovery",
+          "rating": 62.724272,
+          "target": 49,
+          "probability": 0.7583563609401713
+        }
+      ],
+      "probability": 0.8444120335265575,
+      "rating": 64.5004,
+      "challenge": 53
+    }
+  },
+  {
+    "name": "damaged_classified",
+    "decks": [
+      {
+        "id": 110,
+        "slots": [
+          "weapons:0",
+          "equipment:0"
+        ],
+        "damage": 20,
+        "adjustments": {
+          "condition": 0.7894736842105263,
+          "ability": {
+            "name": "Bengal Protocol",
+            "effect": "energy",
+            "power": 15,
+            "ap": 2
+          },
+          "upgrades": {
+            "performance": 2,
+            "systems": 1
+          },
+          "mastery": 5,
+          "pilot": {
+            "effect": "accuracy",
+            "level": 2
+          },
+          "support": {
+            "effect": "scan"
+          },
+          "maneuvers": [
+            {
+              "id": 0,
+              "name": "Barrel Roll",
+              "effect": "evade",
+              "power": 15,
+              "price": 250
+            }
+          ]
+        }
+      }
+    ],
+    "formation": "Shield",
+    "mission": {
+      "kind": "Reconnaissance",
+      "challenge": 72,
+      "weather": "Interference"
+    },
+    "enemy": null,
+    "expected_decks": [
+      {
+        "id": 110,
+        "stats": {
+          "air_combat": 58.02442105263158,
+          "strike": 41.68421052631579,
+          "agility": 75.72631578947369,
+          "survivability": 53.72631578947368,
+          "speed": 58.357894736842105,
+          "payload": 41.68421052631579,
+          "avionics": 67.62105263157895,
+          "stealth": 26.86315789473684,
+          "endurance": 64.37894736842105,
+          "reliability": 64.84210526315789,
+          "support": 51.873684210526314,
+          "versatility": 49.09473684210526
+        },
+        "hull": 95,
+        "damage": 20
+      }
+    ],
+    "expected_preview": {
+      "phases": [
+        {
+          "name": "Preparation",
+          "rating": 53.06637473684211,
+          "target": 69,
+          "probability": 0.2095231551747897
+        },
+        {
+          "name": "Initial contact",
+          "rating": 53.318332631578954,
+          "target": 72,
+          "probability": 0.17410549856822027
+        },
+        {
+          "name": "Primary objective",
+          "rating": 51.20336842105263,
+          "target": 75,
+          "probability": 0.12099380158858049
+        },
+        {
+          "name": "Objective resolution",
+          "rating": 52.18519578947368,
+          "target": 73,
+          "probability": 0.15000433987684303
+        },
+        {
+          "name": "Recovery",
+          "rating": 53.75151157894737,
+          "target": 68,
+          "probability": 0.2337289164366127
+        }
+      ],
+      "probability": 0.04104418237866446,
+      "rating": 54.20336842105263,
+      "challenge": 72
+    }
+  },
+  {
+    "name": "two_aircraft",
+    "decks": [
+      {
+        "id": 0,
+        "slots": [
+          "weapons:7"
+        ],
+        "damage": 0,
+        "adjustments": {}
+      },
+      {
+        "id": 1,
+        "slots": [],
+        "damage": 0,
+        "adjustments": {}
+      }
+    ],
+    "formation": "Arrow",
+    "mission": {
+      "kind": "Escort",
+      "challenge": 65,
+      "weather": "Storm"
+    },
+    "enemy": null,
+    "expected_decks": [
+      {
+        "id": 0,
+        "stats": {
+          "air_combat": 63.48,
+          "strike": 51.48,
+          "agility": 74.0,
+          "survivability": 59.0,
+          "speed": 59.0,
+          "payload": 45.0,
+          "avionics": 48.0,
+          "stealth": 29.0,
+          "endurance": 52.0,
+          "reliability": 70.0,
+          "support": 56.0,
+          "versatility": 53.0
+        },
+        "hull": 100,
+        "damage": 0
+      },
+      {
+        "id": 1,
+        "stats": {
+          "air_combat": 64.0,
+          "strike": 39.0,
+          "agility": 57.0,
+          "survivability": 60.0,
+          "speed": 72.0,
+          "payload": 49.0,
+          "avionics": 53.0,
+          "stealth": 27.0,
+          "endurance": 58.0,
+          "reliability": 67.0,
+          "support": 52.0,
+          "versatility": 46.0
+        },
+        "hull": 90,
+        "damage": 0
+      }
+    ],
+    "expected_preview": {
+      "phases": [
+        {
+          "name": "Preparation",
+          "rating": 62.26708359999999,
+          "target": 62,
+          "probability": 0.5055640119803222
+        },
+        {
+          "name": "Initial contact",
+          "rating": 60.7066836,
+          "target": 65,
+          "probability": 0.41149795124215766
+        },
+        {
+          "name": "Primary objective",
+          "rating": 62.552769999999995,
+          "target": 68,
+          "probability": 0.38842539493297806
+        },
+        {
+          "name": "Objective resolution",
+          "rating": 61.833483599999994,
+          "target": 66,
+          "probability": 0.4140592247008914
+        },
+        {
+          "name": "Recovery",
+          "rating": 62.08388360000001,
+          "target": 61,
+          "probability": 0.5225655689184214
+        }
+      ],
+      "probability": 0.40335296330139897,
+      "rating": 65.55277,
+      "challenge": 65
+    }
+  },
+  {
+    "name": "duel",
+    "decks": [
+      {
+        "id": 0,
+        "slots": [],
+        "damage": 0,
+        "adjustments": {}
+      }
+    ],
+    "formation": "Balanced",
+    "mission": {
+      "kind": "Duel",
+      "challenge": 0,
+      "weather": "Clear"
+    },
+    "enemy": {
+      "air_combat": 64,
+      "strike": 39,
+      "agility": 57,
+      "survivability": 60,
+      "speed": 72,
+      "payload": 49,
+      "avionics": 53,
+      "stealth": 27,
+      "endurance": 58,
+      "reliability": 67,
+      "support": 52,
+      "versatility": 46
+    },
+    "expected_decks": [
+      {
+        "id": 0,
+        "stats": {
+          "air_combat": 57.0,
+          "strike": 45.0,
+          "agility": 74.0,
+          "survivability": 59.0,
+          "speed": 59.0,
+          "payload": 45.0,
+          "avionics": 48.0,
+          "stealth": 29.0,
+          "endurance": 52.0,
+          "reliability": 70.0,
+          "support": 56.0,
+          "versatility": 53.0
+        },
+        "hull": 100,
+        "damage": 0
+      }
+    ],
+    "expected_preview": {
+      "phases": [
+        {
+          "name": "Preparation",
+          "rating": 60.178000000000004,
+          "target": 59.410000000000004,
+          "probability": 0.515994540902702
+        },
+        {
+          "name": "Initial contact",
+          "rating": 57.554,
+          "target": 58.05000000000001,
+          "probability": 0.48966813757586414
+        },
+        {
+          "name": "Primary objective",
+          "rating": 59.650000000000006,
+          "target": 59.650000000000006,
+          "probability": 0.5
+        },
+        {
+          "name": "Objective resolution",
+          "rating": 59.922000000000004,
+          "target": 59.09,
+          "probability": 0.5173263930646402
+        },
+        {
+          "name": "Recovery",
+          "rating": 59.426,
+          "target": 60.066,
+          "probability": 0.48666982626176764
+        }
+      ],
+      "probability": 0.5036230708082271,
+      "rating": 59.650000000000006,
+      "challenge": 59.650000000000006
+    }
+  }
+]

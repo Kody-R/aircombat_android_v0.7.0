@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mission:0",
+    "index": 0,
+    "name": "First patrol",
+    "domain": "air",
+    "contacts": 1,
+    "metadata": {
+      "chapter": 1,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:1",
+    "index": 1,
+    "name": "Border watch",
+    "domain": "air",
+    "contacts": 2,
+    "metadata": {
+      "chapter": 1,
+      "ace": null,
+      "reward": null,
+      "environment": "Night",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:2",
+    "index": 2,
+    "name": "Broken shield",
+    "domain": "ground",
+    "contacts": 2,
+    "metadata": {
+      "chapter": 1,
+      "ace": null,
+      "reward": null,
+      "environment": "Storm",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:3",
+    "index": 3,
+    "name": "Iron sky",
+    "domain": "air",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 1,
+      "ace": "Viper",
+      "reward": 4,
+      "environment": "Interference",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:4",
+    "index": 4,
+    "name": "Crossfire",
+    "domain": "ground",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 1,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:5",
+    "index": 5,
+    "name": "Night watch",
+    "domain": "air",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 2,
+      "ace": null,
+      "reward": null,
+      "environment": "Night",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:6",
+    "index": 6,
+    "name": "Steel horizon",
+    "domain": "ground",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 2,
+      "ace": null,
+      "reward": null,
+      "environment": "Storm",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:7",
+    "index": 7,
+    "name": "Rival ace",
+    "domain": "air",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 2,
+      "ace": null,
+      "reward": null,
+      "environment": "Interference",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:8",
+    "index": 8,
+    "name": "Thunder road",
+    "domain": "ground",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 2,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:9",
+    "index": 9,
+    "name": "Final offensive",
+    "domain": "air",
+    "contacts": 5,
+    "metadata": {
+      "chapter": 2,
+      "ace": "Reaper",
+      "reward": 38,
+      "environment": "Night",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:10",
+    "index": 10,
+    "name": "Silent Frontier",
+    "domain": "air",
+    "contacts": 2,
+    "metadata": {
+      "chapter": 3,
+      "ace": null,
+      "reward": null,
+      "environment": "Storm",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:11",
+    "index": 11,
+    "name": "Dust Trail",
+    "domain": "ground",
+    "contacts": 2,
+    "metadata": {
+      "chapter": 3,
+      "ace": null,
+      "reward": null,
+      "environment": "Interference",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:12",
+    "index": 12,
+    "name": "Cloud Gate",
+    "domain": "air",
+    "contacts": 2,
+    "metadata": {
+      "chapter": 3,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": true
+    }
+  },
+  {
+    "id": "mission:13",
+    "index": 13,
+    "name": "Red Horizon",
+    "domain": "air",
+    "contacts": 2,
+    "metadata": {
+      "chapter": 3,
+      "ace": null,
+      "reward": null,
+      "environment": "Night",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:14",
+    "index": 14,
+    "name": "Broken Compass",
+    "domain": "air",
+    "contacts": 2,
+    "metadata": {
+      "chapter": 3,
+      "ace": "Ghost",
+      "reward": 16,
+      "environment": "Storm",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:15",
+    "index": 15,
+    "name": "Northern Watch",
+    "domain": "air",
+    "contacts": 2,
+    "metadata": {
+      "chapter": 4,
+      "ace": null,
+      "reward": null,
+      "environment": "Interference",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:16",
+    "index": 16,
+    "name": "Silver Passage",
+    "domain": "ground",
+    "contacts": 2,
+    "metadata": {
+      "chapter": 4,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:17",
+    "index": 17,
+    "name": "Storm Line",
+    "domain": "air",
+    "contacts": 2,
+    "metadata": {
+      "chapter": 4,
+      "ace": null,
+      "reward": null,
+      "environment": "Night",
+      "reinforcement": true
+    }
+  },
+  {
+    "id": "mission:18",
+    "index": 18,
+    "name": "Ember Valley",
+    "domain": "air",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 4,
+      "ace": null,
+      "reward": null,
+      "environment": "Storm",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:19",
+    "index": 19,
+    "name": "Last Beacon",
+    "domain": "air",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 4,
+      "ace": "Longbow",
+      "reward": 46,
+      "environment": "Interference",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:20",
+    "index": 20,
+    "name": "Iron Echo",
+    "domain": "air",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 5,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:21",
+    "index": 21,
+    "name": "Night Passage",
+    "domain": "ground",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 5,
+      "ace": null,
+      "reward": null,
+      "environment": "Night",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:22",
+    "index": 22,
+    "name": "Falling Star",
+    "domain": "air",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 5,
+      "ace": null,
+      "reward": null,
+      "environment": "Storm",
+      "reinforcement": true
+    }
+  },
+  {
+    "id": "mission:23",
+    "index": 23,
+    "name": "Blue Divide",
+    "domain": "air",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 5,
+      "ace": null,
+      "reward": null,
+      "environment": "Interference",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:24",
+    "index": 24,
+    "name": "Thunder Gate",
+    "domain": "air",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 5,
+      "ace": "Anvil",
+      "reward": 47,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:25",
+    "index": 25,
+    "name": "Cold Signal",
+    "domain": "air",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 6,
+      "ace": null,
+      "reward": null,
+      "environment": "Night",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:26",
+    "index": 26,
+    "name": "Shadow Patrol",
+    "domain": "ground",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 6,
+      "ace": null,
+      "reward": null,
+      "environment": "Storm",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:27",
+    "index": 27,
+    "name": "Black Lantern",
+    "domain": "air",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 6,
+      "ace": null,
+      "reward": null,
+      "environment": "Interference",
+      "reinforcement": true
+    }
+  },
+  {
+    "id": "mission:28",
+    "index": 28,
+    "name": "Phantom Line",
+    "domain": "air",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 6,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:29",
+    "index": 29,
+    "name": "Crimson Dawn",
+    "domain": "air",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 6,
+      "ace": "Blackout",
+      "reward": 14,
+      "environment": "Night",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:30",
+    "index": 30,
+    "name": "Glass Sky",
+    "domain": "air",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 7,
+      "ace": null,
+      "reward": null,
+      "environment": "Storm",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:31",
+    "index": 31,
+    "name": "Project Eclipse",
+    "domain": "ground",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 7,
+      "ace": null,
+      "reward": null,
+      "environment": "Interference",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:32",
+    "index": 32,
+    "name": "Silent Crown",
+    "domain": "air",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 7,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": true
+    }
+  },
+  {
+    "id": "mission:33",
+    "index": 33,
+    "name": "Raven Rising",
+    "domain": "air",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 7,
+      "ace": null,
+      "reward": null,
+      "environment": "Night",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:34",
+    "index": 34,
+    "name": "Broken Crown",
+    "domain": "air",
+    "contacts": 5,
+    "metadata": {
+      "chapter": 7,
+      "ace": "Raven",
+      "reward": 62,
+      "environment": "Storm",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:35",
+    "index": 35,
+    "name": "Final Shield",
+    "domain": "air",
+    "contacts": 5,
+    "metadata": {
+      "chapter": 8,
+      "ace": null,
+      "reward": null,
+      "environment": "Interference",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:36",
+    "index": 36,
+    "name": "Dark Horizon",
+    "domain": "ground",
+    "contacts": 5,
+    "metadata": {
+      "chapter": 8,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:37",
+    "index": 37,
+    "name": "Last Light",
+    "domain": "air",
+    "contacts": 5,
+    "metadata": {
+      "chapter": 8,
+      "ace": null,
+      "reward": null,
+      "environment": "Night",
+      "reinforcement": true
+    }
+  },
+  {
+    "id": "mission:38",
+    "index": 38,
+    "name": "Sovereign Trial",
+    "domain": "air",
+    "contacts": 5,
+    "metadata": {
+      "chapter": 8,
+      "ace": null,
+      "reward": null,
+      "environment": "Storm",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:39",
+    "index": 39,
+    "name": "End of the Storm",
+    "domain": "air",
+    "contacts": 5,
+    "metadata": {
+      "chapter": 8,
+      "ace": "Sovereign",
+      "reward": 92,
+      "environment": "Interference",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:40",
+    "index": 40,
+    "name": "Aftermath",
+    "domain": "air",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 9,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": true
+    }
+  },
+  {
+    "id": "mission:41",
+    "index": 41,
+    "name": "Silent Frontier",
+    "domain": "ground",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 9,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:42",
+    "index": 42,
+    "name": "Broken Crown",
+    "domain": "air",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 9,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:43",
+    "index": 43,
+    "name": "Northern Star",
+    "domain": "ground",
+    "contacts": 3,
+    "metadata": {
+      "chapter": 9,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": true
+    }
+  },
+  {
+    "id": "mission:44",
+    "index": 44,
+    "name": "Deep Horizon",
+    "domain": "air",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 9,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:45",
+    "index": 45,
+    "name": "Skyforge",
+    "domain": "ground",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 10,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:46",
+    "index": 46,
+    "name": "Last Sentinel",
+    "domain": "air",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 10,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": true
+    }
+  },
+  {
+    "id": "mission:47",
+    "index": 47,
+    "name": "Nightfall",
+    "domain": "ground",
+    "contacts": 4,
+    "metadata": {
+      "chapter": 10,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:48",
+    "index": 48,
+    "name": "New Dawn",
+    "domain": "air",
+    "contacts": 5,
+    "metadata": {
+      "chapter": 10,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": false
+    }
+  },
+  {
+    "id": "mission:49",
+    "index": 49,
+    "name": "Final Watch",
+    "domain": "ground",
+    "contacts": 5,
+    "metadata": {
+      "chapter": 10,
+      "ace": null,
+      "reward": null,
+      "environment": "Clear",
+      "reinforcement": true
+    }
+  }
+]

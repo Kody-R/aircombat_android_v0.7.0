@@ -1,0 +1,18 @@
+AirCombat Native v0.4.0 verification
+Original Python: 11/11 passed
+PASS: 39 manifest hashes and runtime projections
+Original archive files: 40/40 matched
+domain/src/test/kotlin/aircombat/Verification.kt:117:63: warning: name shadowed: d
+        fun clear(c:Career,i:Int,passCount:Int=5):Career {val d=svc.prepareCampaign(c,i);return svc.apply(c,d,Outcome(List(5){it<passCount},d.decks.associate{it.id to it.damage}))}
+                                                              ^
+PASS catalog integrity: 400 cards, 220 aircraft, 2640 ratings, 110 complete variants, 50 missions, 13 profiles
+PASS vector starter_patrol: 0.8444120335265576
+PASS vector damaged_classified: 0.04104418237866446
+PASS vector two_aircraft: 0.4033529633013989
+PASS vector duel: 0.5036230708082273
+PASS career transactions: save round trip, stale/duplicate rejection, win/loss, repairs, duel isolation, crew, invalid loads and mastery
+PASS economy: category distribution, 30-attempt fallback, duplicate aircraft, persistent pack grants, dealership, purchase restrictions, recycle protection, acquired aircraft deployment, emergency recovery, stale mission rejection
+PASS squadron: four-aircraft roster, shared shortages, leader-only crew, classified wingman ability, all formations, presets, promotions, per-aircraft results, one mission reward, repairs, stale and duplicate prevention, solo duel and legacy save compatibility
+PASS campaign: 150 mission/difficulty constructions, all 50 sequential clears, eight grants, duplicate conversion, replay and best rank, ranked wins, difficulty persistence, stale rejection, save round trips, locked missions and grounded winner
+ALL KOTLIN CHECKS PASSED
+Gradle bootstrap attempted: DNS failed for raw.githubusercontent.com. No Android SDK/Gradle installed; APK/UI not compiled, no device or remote CI run.

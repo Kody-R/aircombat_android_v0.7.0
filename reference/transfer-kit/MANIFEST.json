@@ -1,0 +1,220 @@
+{
+  "package": "AirCombat Native Android Transfer Kit",
+  "source_archives": [
+    {
+      "name": "aircombat_android_v0.7.0.zip",
+      "sha256": "50aee1127d21177464b4ac900819b00c36bbb097cb1a55f70938e27f08484371",
+      "role": "authoritative Android Card Command v0.7.0"
+    },
+    {
+      "name": "aircombat_tactical_v0.9.0.zip",
+      "sha256": "27c8d640afcc01f0615db3f850f3dd5bf2173bc11108e066dc42991e5a120e28",
+      "role": "optional historical Python excerpts"
+    }
+  ],
+  "original_json": {
+    "card_stats.json": {
+      "bytes": 80703,
+      "sha256": "67ad32af5949c04c4facbedeb3bdc31e9ccec919181384d2492a8cc91adcdb37"
+    },
+    "catalog.json": {
+      "bytes": 70944,
+      "sha256": "0b0fac51ea5adf5ef4e46ae56cb7b370a280829425983810e2fc4cdb335959b4"
+    },
+    "maneuvers.json": {
+      "bytes": 2146,
+      "sha256": "19c024261bfaa7e298cb20efb291e187eca5d5991205b05b87796eefad1cae48"
+    },
+    "pilots.json": {
+      "bytes": 1647,
+      "sha256": "099f39c0173535cd37de98052ee791e3fb21760122a32d484350d6b4e03bab46"
+    },
+    "secret_variants.json": {
+      "bytes": 85044,
+      "sha256": "901f46fb26d474db99f460bda03dc8d06587e0f637771a103af87433bf97030f"
+    },
+    "support.json": {
+      "bytes": 841,
+      "sha256": "9d16280bccfe800b2132d0f36571c200eb3886bf98f72c5e7496260d84764912"
+    }
+  },
+  "counts": {
+    "standard_aircraft": 110,
+    "classified_aircraft": 110,
+    "weapons": 75,
+    "equipment": 40,
+    "pilots": 30,
+    "support": 15,
+    "maneuvers": 20,
+    "total_cards": 400,
+    "aircraft_stat_values": 2640,
+    "missions": 50,
+    "mission_profiles": 13,
+    "role_art": 6
+  },
+  "validation": {
+    "portable_tests_passed": 11,
+    "original_static_tests_passed": 8,
+    "original_data_byte_for_byte": true,
+    "godot_runtime_executed": false,
+    "native_app_built": false
+  },
+  "files": {
+    "README.md": {
+      "bytes": 2691,
+      "sha256": "d31752f50f5d7f3e14e4bcf082231ebc549cb158962ba9414c74da4dbe71aaea"
+    },
+    "START_NEW_CHAT.md": {
+      "bytes": 2823,
+      "sha256": "7bc95ed0cc27c6837af1cde15ccb95b332977772b33410c73d496d1a51b41b7d"
+    },
+    "VALIDATION.txt": {
+      "bytes": 1761,
+      "sha256": "bd8d43689c047801de23c95bac04d04e323e9d81d575b59e623b78dfdcd9e7d8"
+    },
+    "art/agile.svg": {
+      "bytes": 662,
+      "sha256": "6ff55f7ad87847ab4a99d499cdf629b021a9ce0bb4ca41cc3262f284adb9bb1b"
+    },
+    "art/armored.svg": {
+      "bytes": 662,
+      "sha256": "e55787f65b222abac2b7f81bc6952ac34df90b9dd29e919cb34842f938c3f48c"
+    },
+    "art/heavy.svg": {
+      "bytes": 660,
+      "sha256": "385f0d7cd945d715c311d550fadea3ca046d1c936c8af6b460da23224eaac91d"
+    },
+    "art/interceptor.svg": {
+      "bytes": 647,
+      "sha256": "05255ff9b99e5529c2168d501faa5bebc7efc3d78405b8eac3dc40568c95e685"
+    },
+    "art/multirole.svg": {
+      "bytes": 662,
+      "sha256": "e48d42395fd052cb5ffb45dcc61b221d436368b6c3b26172c0ea7ab4eb6d94a4"
+    },
+    "art/stealth.svg": {
+      "bytes": 585,
+      "sha256": "7f95a895763ed2ce2780e9dee2e92f1364f6999872fd88279a747819b3e151ff"
+    },
+    "data/original/card_stats.json": {
+      "bytes": 80703,
+      "sha256": "67ad32af5949c04c4facbedeb3bdc31e9ccec919181384d2492a8cc91adcdb37"
+    },
+    "data/original/catalog.json": {
+      "bytes": 70944,
+      "sha256": "0b0fac51ea5adf5ef4e46ae56cb7b370a280829425983810e2fc4cdb335959b4"
+    },
+    "data/original/maneuvers.json": {
+      "bytes": 2146,
+      "sha256": "19c024261bfaa7e298cb20efb291e187eca5d5991205b05b87796eefad1cae48"
+    },
+    "data/original/pilots.json": {
+      "bytes": 1647,
+      "sha256": "099f39c0173535cd37de98052ee791e3fb21760122a32d484350d6b4e03bab46"
+    },
+    "data/original/secret_variants.json": {
+      "bytes": 85044,
+      "sha256": "901f46fb26d474db99f460bda03dc8d06587e0f637771a103af87433bf97030f"
+    },
+    "data/original/support.json": {
+      "bytes": 841,
+      "sha256": "9d16280bccfe800b2132d0f36571c200eb3886bf98f72c5e7496260d84764912"
+    },
+    "data/portable/cards.json": {
+      "bytes": 427414,
+      "sha256": "140632cba36dcb6c0a9de6a6b8b7d2d7e2d2aa3ba2e4da497934361369fd8d8e"
+    },
+    "data/portable/missions.json": {
+      "bytes": 13198,
+      "sha256": "2d4d7951ba01597d41e60b25938f380e4ec09e18808c3d817ad7fef0b0a74953"
+    },
+    "data/portable/simulation_rules.json": {
+      "bytes": 2847,
+      "sha256": "33e7be528a519039394091443e1b5980d84cc1d40f88065e5e1473a8db9d4f1f"
+    },
+    "data/portable/starter_career.json": {
+      "bytes": 770,
+      "sha256": "c704e2027c215badc4683604d2e31a8c6e6e506e2af19a36610d0f85dd24c03b"
+    },
+    "docs/DATA_DICTIONARY.md": {
+      "bytes": 4039,
+      "sha256": "7fd1b6c7d924720b7554d7ff086fe01f6bf45a90e37e6af335532aab2313a488"
+    },
+    "docs/GAMEPLAY_SPEC.md": {
+      "bytes": 11025,
+      "sha256": "a4ceecd5066dfb5b501944f58de3d99eae8e2452d1a83648678955ce81590bf8"
+    },
+    "docs/NATIVE_ARCHITECTURE.md": {
+      "bytes": 2393,
+      "sha256": "7f06a5d35ebeafa7526820af69cd77be4b3b1c8e5c90c9a7b4509ad348e28511"
+    },
+    "reference/legacy_godot/ORIGINAL_README.md": {
+      "bytes": 7847,
+      "sha256": "57b8e25f329353a65acae3c6680551a7cccac38f8d909539ed48caef9fb94be9"
+    },
+    "reference/legacy_godot/generate_card_stats.py": {
+      "bytes": 3521,
+      "sha256": "61bf143773b027a9e2d366e1a61408d1db4a7b3f64306c0574e93a7ba2fe99b8"
+    },
+    "reference/legacy_godot/main.gd": {
+      "bytes": 32293,
+      "sha256": "23c935d795dce749801d29eec0263f080c929a576e00460324c45c53266ba772"
+    },
+    "reference/legacy_godot/simulation.gd": {
+      "bytes": 6923,
+      "sha256": "fee2fa92c2655f74dcb586db8d72064c1112e601c5cc09752a45ffb761889ef5"
+    },
+    "reference/legacy_godot/test_data.py": {
+      "bytes": 2792,
+      "sha256": "bfc106706f08e036528a446d5a2a96e058d09943f56e66eee7ed2e4869eef65c"
+    },
+    "reference/legacy_godot/test_simulation.gd": {
+      "bytes": 2467,
+      "sha256": "57ced1a8a12f271578bf877e9106c6a58088c2184972a60e611a9d205b262770"
+    },
+    "reference/legacy_godot/warfare.gd": {
+      "bytes": 1900,
+      "sha256": "99a7c6296965d700241f82f946b82f469235ba14d6cf70d3bbfe64388f03051e"
+    },
+    "reference/legacy_python_v0.9.0/ORIGINAL_README.md": {
+      "bytes": 1984,
+      "sha256": "a7d9d87f45a30d6b1b261cc7213483cafc660f466d79dc2b73593cfd75c2f6e9"
+    },
+    "reference/legacy_python_v0.9.0/README.md": {
+      "bytes": 352,
+      "sha256": "61d50e9a4e75cf41e7e4a73d6974ac4798d63902b6ab2fc1d032a93aa163831a"
+    },
+    "reference/legacy_python_v0.9.0/advanced.py": {
+      "bytes": 1111,
+      "sha256": "9fea88461787033ac18f2e3152f579976c18e460e644f7191b67a34cc063545d"
+    },
+    "reference/legacy_python_v0.9.0/economy.py": {
+      "bytes": 1273,
+      "sha256": "308771dc91a0b7cc1ee9f76adff5679d893be8d8606be3ace487d6d59eced047"
+    },
+    "reference/legacy_python_v0.9.0/endgame.py": {
+      "bytes": 2083,
+      "sha256": "fc562d3c00038ae6faab0b3dda2f20ce0e9f1ea0f1a6013c11aa25bceba94084"
+    },
+    "reference/legacy_python_v0.9.0/research.py": {
+      "bytes": 1227,
+      "sha256": "82e129fb915b344a53dc8f485972e95b7407590e3b8602bd1eb96364ab1c6f66"
+    },
+    "reference/legacy_python_v0.9.0/warfare.py": {
+      "bytes": 1799,
+      "sha256": "9a44fc25dd87b09b20e8ed9b3af449fe2cf9c57c64b8916a9b724ceea314c203"
+    },
+    "reference/portable/engine.py": {
+      "bytes": 7143,
+      "sha256": "e24fc0102c23a9e9e0c4effad2bc368db3434dfe44fc88c7a2760dfc70913296"
+    },
+    "tests/simulation_vectors.json": {
+      "bytes": 8848,
+      "sha256": "5ae83c6638bf7f01a4d5b088bd58bd02f3b2a79a1cb477eb457d6ad150cff12f"
+    },
+    "tests/test_transfer.py": {
+      "bytes": 5000,
+      "sha256": "774b207b4b89e5f4df62dcfefc87119dfd4b56512150c532e0a28fe1d027cc87"
+    }
+  }
+}

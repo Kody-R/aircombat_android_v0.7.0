@@ -1,0 +1,1 @@
+Historical optional reference from the terminal edition, NOT the Android v0.7.0 rules. These excerpts preserve ideas for future endgame/economy/research features; they may import modules not included here and are not intended to run as a standalone application. Do not restore manual combat or silently replace the v0.7.0 rules with these older rules.
